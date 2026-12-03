@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 270" role="img" aria-labelledby="title desc">
-  <title id="title">Three layers of my design practice</title>
+  <title id="title">My design stack</title>
   <desc id="desc">AI commerce and developer tools rest on an engineering foundation.</desc>
   <defs>
     <pattern id="dots" width="12" height="12" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".7" fill="#bcbcaf"/></pattern>
@@ -16,8 +16,8 @@
     <path d="M39 75l81-40 83 40-81 41z" fill="#e2e4f0" stroke="#536181"/>
     <path d="M39 75v7l83 41 81-41v-7l-81 41z" fill="#d0d5e5" stroke="#536181"/>
     <path d="M120 59q-1 13-22 17 21 3 22 17 3-14 23-17-20-4-23-17z" fill="#536181"/>
-    <g fill="none" stroke="#94958c"><path d="M203 75h25l9-10h13m-47 54h46m-46 44h24l10 10h13"/></g>
+    <g fill="none" stroke="#94958c"><path d="M203 75h12l9-10h8 M203 119h29 M203 163h12l9 10h8"/></g>
   </g>
-  <g fill="#38435a" font-family="Georgia,serif" font-size="16"><text x="255" y="69">AI commerce</text><text x="255" y="124">Developer tools</text><text x="255" y="178">Engineering</text></g>
-  <text x="39" y="244" fill="#576459" font-family="monospace" font-size="9" letter-spacing="1.4">FIG. 01  /  LAYERS OF PRACTICE</text>
+  <g fill="#38435a" font-family="Georgia,serif" font-size="16"><text x="239" y="69">AI commerce</text><text x="239" y="124">Developer tools</text><text x="239" y="178">Engineering</text></g>
+  <text x="39" y="244" fill="#576459" font-family="monospace" font-size="10" letter-spacing="1.4">MY DESIGN STACK</text>
 </svg>
