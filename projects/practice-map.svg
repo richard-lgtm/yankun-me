@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 270" role="img" aria-labelledby="title desc">
+  <title id="title">Three layers of my design practice</title>
+  <desc id="desc">AI commerce and developer tools rest on an engineering foundation.</desc>
+  <defs>
+    <pattern id="dots" width="12" height="12" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".7" fill="#bcbcaf"/></pattern>
+    <pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(32)"><path d="M0 0v6" stroke="#92a99e" stroke-width="1"/></pattern>
+  </defs>
+  <rect x="10" y="12" width="336" height="233" fill="url(#dots)" opacity=".55"/>
+  <g stroke-linejoin="round" stroke-width="1.25">
+    <path d="M39 163l81-40 83 40-81 41z" fill="#d2dfd4" stroke="#47685b"/>
+    <path d="M39 163l81-40 83 40-81 41z" fill="url(#hatch)"/>
+    <path d="M39 163v7l83 41 81-41v-7l-81 41z" fill="#e1e9de" stroke="#47685b"/>
+    <path d="M39 119l81-40 83 40-81 41z" fill="#dedfd5" stroke="#676858"/>
+    <path d="M39 119v7l83 41 81-41v-7l-81 41z" fill="#ebeade" stroke="#676858"/>
+    <g fill="none" stroke="#676858"><path d="m88 115-10 5 10 5m65-10 10 5-10 5m-22-20-20 29"/></g>
+    <path d="M39 75l81-40 83 40-81 41z" fill="#e2e4f0" stroke="#536181"/>
+    <path d="M39 75v7l83 41 81-41v-7l-81 41z" fill="#d0d5e5" stroke="#536181"/>
+    <path d="M120 59q-1 13-22 17 21 3 22 17 3-14 23-17-20-4-23-17z" fill="#536181"/>
+    <g fill="none" stroke="#94958c"><path d="M203 75h25l9-10h13m-47 54h46m-46 44h24l10 10h13"/></g>
+  </g>
+  <g fill="#38435a" font-family="Georgia,serif" font-size="16"><text x="255" y="69">AI commerce</text><text x="255" y="124">Developer tools</text><text x="255" y="178">Engineering</text></g>
+  <text x="39" y="244" fill="#576459" font-family="monospace" font-size="9" letter-spacing="1.4">FIG. 01  /  LAYERS OF PRACTICE</text>
+</svg>
