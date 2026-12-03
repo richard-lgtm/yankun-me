@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="robots" content="noindex" />
+  <title>Yankun Zhao — Direction A: Editorial refined</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Newsreader:opsz,wght@6..72,300;6..72,400;6..72,500&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --paper: #F7F3EC;
+      --paper-deep: #EFE9DE;
+      --ink: #22242E;
+      --slate: #4B5673;
+      --muted: #7C8191;
+      --rule: #DCD4C6;
+      --accent: #557CE7;
+      --max: 1120px;
+      --serif: "Newsreader", Georgia, serif;
+      --sans: "Inter", system-ui, -apple-system, sans-serif;
+    }
+    * { box-sizing: border-box; }
+    html { -webkit-text-size-adjust: 100%; }
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: var(--sans);
+      font-size: 16px;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: inherit; text-decoration: none; }
+    img { display: block; max-width: 100%; }
+    .wrap { max-width: var(--max); margin: 0 auto; padding: 0 32px; }
+
+    .top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 28px 0;
+    }
+    .name { font-family: var(--serif); font-size: 22px; font-weight: 500; letter-spacing: -0.01em; }
+    .nav { display: flex; gap: 28px; font-size: 14px; color: var(--slate); }
+    .nav a { padding-bottom: 2px; border-bottom: 1px solid transparent; }
+    .nav a:hover, .nav a.on { color: var(--ink); border-color: var(--ink); }
+
+    .hero { padding: 96px 0 88px; border-bottom: 1px solid var(--rule); }
+    .hero h1 {
+      font-family: var(--serif);
+      font-weight: 300;
+      font-size: clamp(40px, 5.6vw, 72px);
+      line-height: 1.06;
+      letter-spacing: -0.02em;
+      color: var(--slate);
+      max-width: 15ch;
+      margin: 0;
+    }
+    .hero h1 em { font-style: italic; color: var(--ink); }
+    .hero-meta {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 32px;
+      margin-top: 56px;
+      max-width: 820px;
+      font-size: 15px;
+    }
+    .label {
+      display: block;
+      font-size: 12px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-bottom: 6px;
+    }
+
+    .section-head {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      padding: 72px 0 32px;
+    }
+    .section-head h2 { font-family: var(--serif); font-weight: 400; font-size: 32px; margin: 0; letter-spacing: -0.01em; }
+    .section-head span { font-size: 14px; color: var(--muted); }
+
+    .project {
+      display: grid;
+      grid-template-columns: 7fr 5fr;
+      gap: 56px;
+      align-items: center;
+      padding: 40px 0 72px;
+    }
+    .project:nth-of-type(even) { grid-template-columns: 5fr 7fr; }
+    .project:nth-of-type(even) .shot { order: 2; }
+    .shot {
+      background: var(--paper-deep);
+      border-radius: 6px;
+      overflow: hidden;
+      aspect-ratio: 4 / 3;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: transform .25s ease;
+    }
+    .shot img { width: 100%; height: 100%; object-fit: cover; }
+    .shot.framed { padding: 7%; }
+    .shot.framed img { object-fit: contain; border-radius: 4px; box-shadow: 0 18px 40px -24px rgba(34,36,46,.45); }
+    .project:hover .shot { transform: translateY(-4px); }
+    .eyebrow { font-size: 13px; color: var(--muted); letter-spacing: 0.02em; }
+    .project h3 {
+      font-family: var(--serif);
+      font-weight: 400;
+      font-size: clamp(30px, 3.4vw, 42px);
+      line-height: 1.1;
+      letter-spacing: -0.015em;
+      margin: 8px 0 16px;
+    }
+    .project p { margin: 0 0 24px; color: #3D4152; font-size: 17px; }
+    .facts { display: grid; grid-template-columns: 1fr 1fr; gap: 16px 24px; padding-top: 20px; border-top: 1px solid var(--rule); font-size: 14px; }
+    .facts .wide { grid-column: 1 / -1; }
+    .more { display: inline-flex; gap: 8px; margin-top: 28px; font-size: 14px; font-weight: 500; border-bottom: 1px solid var(--ink); padding-bottom: 2px; }
+    .more::after { content: "→"; transition: transform .2s ease; }
+    .project:hover .more::after { transform: translateX(4px); }
+
+    .earlier { border-top: 1px solid var(--rule); }
+    .row {
+      display: grid;
+      grid-template-columns: 2.2fr 3fr 1fr;
+      gap: 24px;
+      align-items: baseline;
+      padding: 22px 0;
+      border-bottom: 1px solid var(--rule);
+    }
+    .row strong { font-family: var(--serif); font-weight: 400; font-size: 22px; }
+    .row span { color: #4A4E5E; }
+    .row em { font-style: normal; color: var(--muted); text-align: right; font-size: 14px; }
+    .row:hover strong { color: var(--accent); }
+
+    .foot {
+      display: flex;
+      justify-content: space-between;
+      gap: 24px;
+      padding: 88px 0 56px;
+      font-size: 14px;
+      color: var(--muted);
+    }
+    .foot .ask { font-family: var(--serif); font-size: 28px; color: var(--ink); max-width: 18ch; line-height: 1.2; }
+    .foot a { color: var(--ink); border-bottom: 1px solid var(--ink); }
+
+    .sample-tag {
+      position: fixed; right: 16px; bottom: 16px; z-index: 10;
+      font: 500 12px/1 var(--sans); letter-spacing: .04em;
+      background: var(--ink); color: var(--paper); padding: 8px 12px; border-radius: 999px;
+    }
+
+    @media (max-width: 860px) {
+      .wrap { padding: 0 20px; }
+      .nav { gap: 18px; }
+      .hero { padding: 56px 0 56px; }
+      .hero-meta { grid-template-columns: 1fr; gap: 18px; margin-top: 36px; }
+      .project, .project:nth-of-type(even) { grid-template-columns: 1fr; gap: 24px; padding: 24px 0 48px; }
+      .project:nth-of-type(even) .shot { order: 0; }
+      .row { grid-template-columns: 1fr; gap: 4px; }
+      .row em { text-align: left; }
+      .foot { flex-direction: column; padding: 64px 0 40px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="top">
+      <a class="name" href="#">Yankun Zhao</a>
+      <nav class="nav">
+        <a class="on" href="#">Work</a>
+        <a href="../contact.html">About</a>
+        <a href="https://standardresume.co/r/kXLaWRpKR2Rg7jzDZPMSO" target="_blank" rel="noopener">Resume</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <h1>Product designer turning <em>complex systems and data</em> into decisions people can act on.</h1>
+      <div class="hero-meta">
+        <div><span class="label">Now</span>Data insight products for brand partners at Zalando</div>
+        <div><span class="label">Before</span>Plugin ecosystem for Vault at HashiCorp</div>
+        <div><span class="label">Background</span>Engineer turned UX designer</div>
+      </div>
+    </section>
+
+    <div class="section-head">
+      <h2>Selected work</h2>
+      <span>2020 – 2026</span>
+    </div>
+
+    <a class="project" href="../market-insight.html">
+      <div class="shot framed"><img src="../projects/market-insight/hero.png" alt="Market insights dashboard" /></div>
+      <div>
+        <div class="eyebrow">Zalando · 2026</div>
+        <h3>Market Insight</h3>
+        <p>Turning Zalando’s search and customer data into insight brand partners can act on, early enough to change what they buy.</p>
+        <div class="facts">
+          <div><span class="label">Role</span>Product designer</div>
+          <div><span class="label">Team</span>PM, 2 applied scientists, 3 engineers</div>
+          <div class="wide"><span class="label">Outcome</span>Heading into beta; one of the most talked-about projects at Partner Day</div>
+        </div>
+        <span class="more">Read case study</span>
+      </div>
+    </a>
+
+    <a class="project" href="../copy-of-sponsorship-calendar.html">
+      <div class="shot"><img src="../myportfolio/e8cbbe5c-9a5b-4ac0-955f-db9812ebf6fc/f4628f53-6451-48b5-a8ab-09f3bc9b776a_rwc_0x0x1776x1776x1776dc2f.png" alt="Vault plugin health screen" /></div>
+      <div>
+        <div class="eyebrow">HashiCorp · 2022 – 2024</div>
+        <h3>Plugin Registry</h3>
+        <p>A three-year vision to move Vault’s bundled plugins into a registry, so upgrades get lighter and the ecosystem can grow.</p>
+        <div class="facts">
+          <div><span class="label">Role</span>Lead designer</div>
+          <div><span class="label">Team</span>2 PMs, 6 engineers</div>
+          <div class="wide"><span class="label">Scope</span>Research, ideation, interaction, visual design, prototyping</div>
+        </div>
+        <span class="more">Read case study</span>
+      </div>
+    </a>
+
+    <a class="project" href="../pio-design-system.html">
+      <div class="shot"><img src="../myportfolio/e8cbbe5c-9a5b-4ac0-955f-db9812ebf6fc/04fb4152-865c-465e-88da-7d81e320cd40_rwc_0x0x1040x1040x1040b8dd.png" alt="PIO design system cover" /></div>
+      <div>
+        <div class="eyebrow">Placements.io · 2020 – 2021</div>
+        <h3>PIO Design System</h3>
+        <p>Replacing three years of one-off Bootstrap components with a shared style guide, pattern library, and front-end code.</p>
+        <div class="facts">
+          <div><span class="label">Role</span>Lead designer</div>
+          <div><span class="label">Team</span>1 engineer</div>
+          <div class="wide"><span class="label">Scope</span>Research, information architecture, interaction, visual design</div>
+        </div>
+        <span class="more">Read case study</span>
+      </div>
+    </a>
+
+    <div class="section-head">
+      <h2>Earlier work</h2>
+      <span>Shorter reads</span>
+    </div>
+    <div class="earlier">
+      <a class="row" href="../calendar.html"><strong>Sponsorship Calendar</strong><span>Redesigning availability and sell-through for online publishers</span><em>Placements.io · 2020</em></a>
+      <a class="row" href="../ticket-inbox.html"><strong>Ticket Inbox</strong><span>Owning the product space for internal campaign operations</span><em>Placements.io · 2021</em></a>
+      <a class="row" href="../mobile-apps.html"><strong>Mobile Apps</strong><span>A collection of PowerApps and consumer app designs</span><em>2016 – 2018</em></a>
+    </div>
+
+    <footer class="foot">
+      <div class="ask">Working on something data-heavy? I’d love to hear about it.</div>
+      <div>
+        <a href="../contact.html">About me</a> &nbsp;·&nbsp;
+        <a href="https://standardresume.co/r/kXLaWRpKR2Rg7jzDZPMSO" target="_blank" rel="noopener">Resume</a>
+      </div>
+    </footer>
+  </div>
+  <div class="sample-tag">Sample · Direction A</div>
+</body>
+</html>
