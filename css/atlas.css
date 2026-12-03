@@ -30,7 +30,7 @@ dialog[aria-label="Expanded portrait"] { border:1px solid var(--rule); backgroun
 dialog[aria-label="Expanded portrait"] form { display:flex; justify-content:space-between; gap:1rem; margin-bottom:.5rem }
 dialog[aria-label="Expanded portrait"] img { display:block; max-width:100%; max-height:75vh; object-fit:contain }
 .home-intro { grid-template-columns:minmax(0,1.35fr) minmax(0,1fr); gap:4%; }
-.home-intro h1 { font-size:clamp(2.5rem,4.7vw,4.5rem); line-height:1.04; letter-spacing:-.045em; text-wrap:balance }
+.home-intro h1 { font-size:clamp(2rem,3.8vw,3.5rem); line-height:1.08; letter-spacing:-.04em; text-wrap:balance }
 .map { display:block; width:min(100%,470px); height:auto; justify-self:end }
 .career, .cards { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 28px }
 .career { border-top: 1px solid var(--ink); padding: 18px 0 30px }
