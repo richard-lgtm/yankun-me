@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 270" role="img" aria-labelledby="title desc">
   <title id="title">My design stack</title>
-  <desc id="desc">My design stack: AI + commerce, developer tools, and prototyping with engineers.</desc>
+  <desc id="desc">My design stack: AI + commerce, developer tools, and coding / prototyping.</desc>
   <defs>
     <pattern id="dots" width="12" height="12" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".7" fill="#bcbcaf"/></pattern>
     <pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(32)"><path d="M0 0v6" stroke="#92a99e" stroke-width="1"/></pattern>
@@ -18,6 +18,6 @@
     <path d="M120 59q-1 13-22 17 21 3 22 17 3-14 23-17-20-4-23-17z" fill="#536181"/>
     <g fill="none" stroke="#94958c"><path d="M203 75h12l9-10h8 M203 119h29 M203 163h12l9 10h8"/></g>
   </g>
-  <g fill="#38435a" font-family="Georgia,serif" font-size="16"><text x="239" y="69">AI + commerce</text><text x="239" y="124">Developer tools</text><text x="239" y="171">Prototyping <tspan x="239" dy="18">with engineers</tspan></text></g>
+  <g fill="#38435a" font-family="Georgia,serif" font-size="16"><text x="239" y="69">AI + commerce</text><text x="239" y="124">Developer tools</text><text x="239" y="178">Coding / prototyping</text></g>
   <text x="39" y="244" fill="#576459" font-family="monospace" font-size="10" letter-spacing="1.4">MY DESIGN STACK</text>
 </svg>
