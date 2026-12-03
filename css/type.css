@@ -1,0 +1,10 @@
+:root {
+  --serif: Georgia, "Times New Roman", serif;
+  --sans: system-ui, sans-serif;
+}
+
+body, button, input, select, textarea { font-family: var(--sans) }
+h1, h2, h3, h4, h5, h6,
+.page-header .title,
+.standard-modules .rich-text .title,
+.other-projects .project-cover .title { font-family: var(--serif) }

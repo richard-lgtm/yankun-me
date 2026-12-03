@@ -839,7 +839,7 @@ nav .link-title:last-child {
   text-align: left; }
 
 .logo {
-  font-family: kwvv;
+  font-family: var(--sans);
   font-size: 28px;
   font-style: normal;
   font-weight: 700;
@@ -859,7 +859,7 @@ nav .link-title:last-child {
     text-transform: uppercase; }
 
 .logo-secondary {
-  font-family: kwvv;
+  font-family: var(--sans);
   font-size: 22px;
   font-style: normal;
   font-weight: 400;
@@ -884,7 +884,7 @@ nav {
   width: 35%; }
   nav .gallery-title a {
     color: #282828;
-    font-family: kwvv;
+    font-family: var(--sans);
     font-size: 16px;
     font-style: normal;
     font-weight: 400;
@@ -902,7 +902,7 @@ nav {
       text-transform: uppercase; }
   nav .project-title a {
     color: #282828;
-    font-family: kwvv;
+    font-family: var(--sans);
     font-size: 16px;
     font-style: normal;
     font-weight: 400;
@@ -920,7 +920,7 @@ nav {
       text-transform: uppercase; }
   nav .page-title a {
     color: #4B5673;
-    font-family: kwvv;
+    font-family: var(--sans);
     font-size: 16px;
     font-style: normal;
     font-weight: 400;
@@ -938,7 +938,7 @@ nav {
       text-transform: uppercase; }
   nav .link-title a {
     color: #282828;
-    font-family: kwvv;
+    font-family: var(--sans);
     font-size: 16px;
     font-style: normal;
     font-weight: 400;
@@ -1071,7 +1071,7 @@ nav {
     display: none; }
   .masthead h1 {
     color: #4B5673;
-    font-family: cmpz;
+    font-family: var(--serif);
     font-size: 46px;
     font-style: normal;
     font-weight: 300;
@@ -1081,7 +1081,7 @@ nav {
     text-align: left; }
   .masthead p {
     color: #959BA9;
-    font-family: kwvv;
+    font-family: var(--sans);
     font-size: 18px;
     font-style: normal;
     font-weight: 400;
@@ -1141,7 +1141,7 @@ nav {
     margin-top: 11px; } }
 
 .site-footer {
-  font-family: kwvv;
+  font-family: var(--sans);
   font-size: 16px;
   font-style: normal;
   font-weight: 400;
@@ -1172,7 +1172,7 @@ nav {
     padding-top: 34px; } }
 
 .cookie-banner {
-  font-family: kwvv;
+  font-family: var(--sans);
   width: 100%; }
   .cookie-banner .close-btn {
     cursor: pointer; }
@@ -1180,7 +1180,7 @@ nav {
 .lightbox-content {
   height: 100%; }
   .lightbox-content .grid__image-caption {
-    font-family: kwvv; }
+    font-family: var(--sans); }
 
 #lightbox-wrap,
 #lightbox-inner-wrap {
@@ -1188,7 +1188,7 @@ nav {
 
 .grid__image-caption,
 .grid__image-caption-lightbox {
-  font-family: kwvv; }
+  font-family: var(--sans); }
 
 .site-content {
   margin-left: 0%;
@@ -2031,7 +2031,7 @@ nav {
 
 .other-projects-title {
   color: #111;
-  font-family: kwvv;
+  font-family: var(--sans);
   font-size: 20px;
   font-style: normal;
   font-weight: 700;
@@ -2075,7 +2075,7 @@ nav {
   width: 100%; }
   .page-header .title {
     color: #111111;
-    font-family: kwvv;
+    font-family: var(--sans);
     font-size: 24px;
     font-style: normal;
     font-weight: 700;
@@ -2087,7 +2087,7 @@ nav {
     width: 100%; }
   .page-header .description {
     color: #999;
-    font-family: kwvv;
+    font-family: var(--sans);
     font-size: 18px;
     font-style: normal;
     font-weight: 400;
@@ -2099,7 +2099,7 @@ nav {
     width: 100%; }
   .page-header .date {
     color: #999;
-    font-family: kwvv;
+    font-family: var(--sans);
     font-size: 18px;
     font-style: normal;
     font-weight: 400;
@@ -2111,7 +2111,7 @@ nav {
     width: 100%; }
   .page-header .custom1 {
     color: #999;
-    font-family: kwvv;
+    font-family: var(--sans);
     font-size: 18px;
     font-style: normal;
     font-weight: 400;
@@ -2123,7 +2123,7 @@ nav {
     width: 100%; }
   .page-header .custom2 {
     color: #999;
-    font-family: kwvv;
+    font-family: var(--sans);
     font-size: 18px;
     font-style: normal;
     font-weight: 400;
@@ -2338,7 +2338,7 @@ nav {
 
 .splash-modules .rich-text .title {
   color: #022A55;
-  font-family: kwvv;
+  font-family: var(--sans);
   font-size: 60px;
   font-style: normal;
   font-weight: 700;
@@ -2350,7 +2350,7 @@ nav {
 
 .splash-modules .rich-text .sub-title {
   color: #022A55;
-  font-family: kwvv;
+  font-family: var(--sans);
   font-size: 60px;
   font-style: normal;
   font-weight: 700;
@@ -2364,7 +2364,7 @@ nav {
 .splash-modules .rich-text div,
 .splash-modules .rich-text p {
   color: #C0C6CC;
-  font-family: kwvv;
+  font-family: var(--sans);
   font-size: 19px;
   font-style: normal;
   font-weight: 400;
@@ -2387,7 +2387,7 @@ nav {
 .splash-modules .module-caption div,
 .splash-modules .module-caption p {
   color: #C0C6CC;
-  font-family: kwvv;
+  font-family: var(--sans);
   font-size: 13px;
   font-style: normal;
   font-weight: 400;
@@ -2603,7 +2603,7 @@ nav {
 
 .standard-modules .rich-text .title {
   color: #4B5673;
-  font-family: cmpz;
+  font-family: var(--serif);
   font-size: 40px;
   font-style: normal;
   font-weight: 300;
@@ -2614,7 +2614,7 @@ nav {
 
 .standard-modules .rich-text .sub-title {
   color: #4B5673;
-  font-family: kwvv;
+  font-family: var(--sans);
   font-size: 14px;
   font-style: normal;
   font-weight: 400;
@@ -2628,7 +2628,7 @@ nav {
 .standard-modules .rich-text div,
 .standard-modules .rich-text p {
   color: #4B5673;
-  font-family: kwvv;
+  font-family: var(--sans);
   font-size: 18px;
   font-style: normal;
   font-weight: 400;
@@ -2650,7 +2650,7 @@ nav {
 .standard-modules .module-caption div,
 .standard-modules .module-caption p {
   color: #959BA9;
-  font-family: kwvv;
+  font-family: var(--sans);
   font-size: 14px;
   font-style: normal;
   font-weight: 400;
@@ -2860,7 +2860,7 @@ nav {
   .other-projects .project-cover .title {
     color: #fff;
     float: none;
-    font-family: kwvv;
+    font-family: var(--sans);
     font-size: 14px;
     font-style: normal;
     font-weight: 600;
@@ -2876,7 +2876,7 @@ nav {
   .other-projects .project-cover .date {
     color: #fff;
     float: none;
-    font-family: kwvv;
+    font-family: var(--sans);
     font-size: 13px;
     font-style: normal;
     font-weight: 600;
@@ -2892,7 +2892,7 @@ nav {
   .other-projects .project-cover .custom1 {
     color: #fff;
     float: none;
-    font-family: kwvv;
+    font-family: var(--sans);
     font-size: 16px;
     font-style: normal;
     font-weight: 400;
@@ -2908,7 +2908,7 @@ nav {
   .other-projects .project-cover .custom2 {
     color: #fff;
     float: none;
-    font-family: kwvv;
+    font-family: var(--sans);
     font-size: 16px;
     font-style: normal;
     font-weight: 400;
@@ -2924,7 +2924,7 @@ nav {
   .other-projects .project-cover .description {
     color: #fff;
     float: none;
-    font-family: kwvv;
+    font-family: var(--sans);
     font-size: 16px;
     font-style: normal;
     font-weight: 400;

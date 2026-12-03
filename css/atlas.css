@@ -4,17 +4,16 @@
   --ink: #23242f;
   --accent: #485775;
   --rule: #cecac1;
-  --serif: Georgia, "Times New Roman", serif;
 }
 * { box-sizing: border-box }
-body { margin: 0; background: var(--paper); color: var(--ink); font: 1rem/1.5 system-ui, sans-serif }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 1rem/1.5 var(--sans) }
 .sheet { width: min(1120px, 82%); margin-inline: auto }
 a { color: inherit; text-underline-offset: .22em }
 a:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px }
 .top, footer { display: flex; justify-content: space-between; align-items: center; padding: 21px 0; border-bottom: 1px solid var(--rule) }
 .brand { font: 1.35rem var(--serif); text-decoration: none }
 .top nav { display: flex; gap: clamp(.85rem, 2vw, 2rem) }
-.eyebrow, nav a, .meta, dt, footer { color: var(--accent); font: 600 .68rem/1.5 system-ui,sans-serif; text-transform: uppercase; letter-spacing: .13em }
+.eyebrow, nav a, .meta, dt, footer { color: var(--accent); font: 600 .68rem/1.5 var(--sans); text-transform: uppercase; letter-spacing: .13em }
 .top nav a, .card, .archive a { text-decoration: none }
 .top nav a:hover, .card:hover h3, .archive a:hover { text-decoration: underline }
 .intro { display: grid; grid-template-columns: 1.65fr 1fr; align-items: center; gap: 2%; padding: clamp(3rem, 7vw, 7rem) 0 clamp(2.4rem, 5vw, 5rem) }
