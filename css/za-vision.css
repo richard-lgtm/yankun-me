@@ -7,7 +7,6 @@
 .za-map caption,.za-results figcaption { text-align:left; font:normal 1.4rem/1.2 var(--serif); color:var(--ink); margin-bottom:.8rem }
 .za-map th,.za-map td { padding:.85em .55em; border-bottom:1px solid var(--rule); overflow-wrap:break-word }
 .za-map thead { background:#e4e9e7; color:var(--accent); font-size:.85em }
-.za-evidence { border-bottom:1px solid var(--rule); padding-bottom:.9rem }
 .za-results { max-width:42rem; padding:clamp(1rem,3vw,2rem); background:#ebece6 }
 .za-results figcaption { padding:0 }
 .za-results figcaption span { display:block; font:.8rem/1.5 var(--sans); color:var(--accent); margin-top:.4rem }
