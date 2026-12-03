@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="robots" content="noindex" />
+  <title>Yankun Zhao — Direction C: Studio layout, editorial type</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #F7F3EC;
+      --panel: #EFE9DE;
+      --ink: #22242E;
+      --body: #4A4E5A;
+      --muted: #7C8191;
+      --rule: #DCD4C6;
+      --teal: #4B5673;
+      --teal-soft: #E7E1D4;
+      --max: 1200px;
+      --display: "Newsreader", Georgia, serif;
+      --sans: "Inter", system-ui, -apple-system, sans-serif;
+      --mono: "Inter", system-ui, -apple-system, sans-serif;
+    }
+    * { box-sizing: border-box; }
+    html { -webkit-text-size-adjust: 100%; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: var(--sans);
+      font-size: 16px;
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: inherit; text-decoration: none; }
+    img { display: block; max-width: 100%; }
+    .wrap { max-width: var(--max); margin: 0 auto; padding: 0 40px; }
+
+    .mono {
+      font-family: var(--mono);
+      font-size: 12px;
+      font-weight: 500;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+    .mono.teal { color: var(--teal); }
+    .sq::before {
+      content: "";
+      display: inline-block;
+      width: 18px; height: 1px;
+      background: var(--teal);
+      margin-right: 10px;
+      vertical-align: 4px;
+    }
+
+    .top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 24px 0;
+      border-bottom: 1px solid var(--rule);
+    }
+    .name { font-family: var(--display); font-weight: 500; font-size: 22px; letter-spacing: -0.01em; }
+    .nav { display: flex; gap: 28px; }
+    .nav a { font-family: var(--mono); font-size: 12px; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); }
+    .nav a:hover, .nav a.on { color: var(--ink); }
+
+    .hero { padding: 104px 0 72px; }
+    .hero h1 {
+      font-family: var(--display);
+      font-weight: 400;
+      font-size: clamp(44px, 6.4vw, 88px);
+      line-height: 1.02;
+      letter-spacing: -0.025em;
+      margin: 24px 0 0;
+      max-width: 14ch;
+    }
+    .hero h1 span { color: var(--teal); font-style: italic; }
+    .hero p { font-size: 20px; color: var(--body); max-width: 40ch; margin: 28px 0 0; }
+
+    .timeline {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      border-top: 1px solid var(--ink);
+      margin-top: 72px;
+    }
+    .timeline div { padding: 18px 24px 0 0; }
+    .timeline strong { display: block; font-weight: 500; margin-top: 8px; font-size: 15px; }
+    .timeline small { color: var(--muted); font-size: 14px; }
+
+    .head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      padding: 96px 0 28px;
+      border-bottom: 1px solid var(--rule);
+      margin-bottom: 40px;
+    }
+    .head h2 { font-family: var(--display); font-weight: 400; font-size: 40px; letter-spacing: -0.015em; line-height: 1.1; margin: 10px 0 0; }
+    .head.plain { border-bottom: 0; margin-bottom: 0; }
+    .head .count { white-space: nowrap; }
+
+    .card { display: block; }
+    .card .media {
+      background: var(--panel);
+      border-radius: 14px;
+      overflow: hidden;
+      position: relative;
+      transition: background .25s ease;
+    }
+    .card:hover .media { background: var(--teal-soft); }
+    .card .media img { transition: transform .35s ease; }
+    .card:hover .media img { transform: scale(1.015); }
+    .card .num {
+      position: absolute; top: 20px; left: 22px;
+      font-family: var(--mono); font-size: 12px; letter-spacing: .14em; color: var(--muted);
+    }
+    .card h3 { font-family: var(--display); font-weight: 400; letter-spacing: -0.015em; margin: 8px 0 8px; }
+    .card p { color: var(--body); margin: 0; }
+    .card .outcome {
+      display: inline-flex; gap: 8px; align-items: baseline;
+      margin-top: 16px; padding: 8px 12px; border-radius: 8px;
+      background: var(--teal-soft); color: var(--ink); font-size: 14px;
+    }
+    .card .outcome b { font-family: var(--mono); font-weight: 600; color: var(--teal); font-size: 11px; letter-spacing: .12em; }
+
+    .feature { display: grid; grid-template-columns: 1.55fr 1fr; gap: 48px; align-items: end; }
+    .feature .media { padding: 64px 56px 0; }
+    .feature .media img { border-radius: 8px 8px 0 0; box-shadow: 0 -1px 0 var(--rule), 0 30px 60px -30px rgba(18,20,23,.35); }
+    .feature h3 { font-size: 52px; line-height: 1.02; }
+    .feature p { font-size: 18px; }
+
+    .pair { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; margin-top: 72px; }
+    .pair .media { aspect-ratio: 5 / 4; }
+    .pair .media img { width: 100%; height: 100%; object-fit: cover; }
+    .pair h3 { font-size: 34px; margin-top: 20px; }
+    .meta-line { margin-top: 18px; }
+
+    .how { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0; border-top: 1px solid var(--ink); }
+    .how div { padding: 24px 32px 0 0; }
+    .how div + div { padding-left: 32px; border-left: 1px solid var(--rule); }
+    .how h4 { font-family: var(--display); font-weight: 400; font-size: 26px; letter-spacing: -0.01em; margin: 14px 0 10px; }
+    .how p { margin: 0; color: var(--body); }
+
+    .list { border-top: 1px solid var(--ink); }
+    .list a {
+      display: grid;
+      grid-template-columns: 70px 1.3fr 2fr 170px 24px;
+      gap: 20px;
+      align-items: baseline;
+      padding: 22px 0;
+      border-bottom: 1px solid var(--rule);
+    }
+    .list strong { font-family: var(--display); font-weight: 400; font-size: 24px; letter-spacing: -0.01em; }
+    .list span { color: var(--body); }
+    .list .arrow { color: var(--muted); transition: transform .2s ease, color .2s ease; }
+    .list a:hover .arrow { transform: translateX(4px); color: var(--teal); }
+    .list a:hover strong { color: var(--teal); }
+
+    .foot { padding: 120px 0 48px; }
+    .foot h2 { font-family: var(--display); font-weight: 400; font-size: clamp(36px, 5vw, 64px); letter-spacing: -0.02em; line-height: 1.05; margin: 20px 0 32px; max-width: 16ch; }
+    .btns { display: flex; gap: 12px; flex-wrap: wrap; }
+    .btn { display: inline-block; padding: 14px 20px; border-radius: 999px; font-weight: 500; font-size: 15px; border: 1px solid var(--ink); }
+    .btn.solid { background: var(--ink); color: var(--bg); }
+    .btn:hover { background: var(--teal); border-color: var(--teal); color: #fff; }
+    .foot h2 em { color: var(--teal); }
+    .base { display: flex; justify-content: space-between; margin-top: 96px; padding-top: 20px; border-top: 1px solid var(--rule); }
+
+    .sample-tag {
+      position: fixed; right: 16px; bottom: 16px; z-index: 10;
+      font: 500 11px/1 var(--mono); letter-spacing: .12em; text-transform: uppercase;
+      background: var(--teal); color: #fff; padding: 9px 12px; border-radius: 999px;
+    }
+
+    @media (max-width: 900px) {
+      .wrap { padding: 0 20px; }
+      .nav { gap: 16px; }
+      .hero { padding: 64px 0 48px; }
+      .hero p { font-size: 18px; }
+      .timeline { grid-template-columns: 1fr; margin-top: 48px; }
+      .timeline div { padding: 16px 0; border-bottom: 1px solid var(--rule); }
+      .head { padding-top: 72px; }
+      .head h2 { font-size: 30px; }
+      .head { align-items: flex-start; gap: 16px; }
+      .feature { grid-template-columns: 1fr; gap: 24px; }
+      .feature .media { padding: 44px 20px 0; }
+      .feature h3 { font-size: 40px; }
+      .pair { grid-template-columns: 1fr; gap: 48px; margin-top: 56px; }
+      .how { grid-template-columns: 1fr; }
+      .how div, .how div + div { padding: 22px 0; border-left: 0; border-bottom: 1px solid var(--rule); }
+      .list a { grid-template-columns: 1fr 24px; gap: 4px 12px; }
+      .list a > :nth-child(1) { grid-column: 1; }
+      .list a > strong { grid-column: 1; }
+      .list a > span, .list a > .mono:not(:first-child) { grid-column: 1; }
+      .list .arrow { grid-column: 2; grid-row: 1 / span 4; align-self: center; }
+      .base { flex-direction: column; gap: 8px; margin-top: 64px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="top">
+      <a class="name" href="#">Yankun Zhao</a>
+      <nav class="nav">
+        <a class="on" href="#">Work</a>
+        <a href="../contact.html">About</a>
+        <a href="https://standardresume.co/r/kXLaWRpKR2Rg7jzDZPMSO" target="_blank" rel="noopener">Resume</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <div class="mono sq">Product designer · Data &amp; platform products</div>
+      <h1>I design products that turn <span>complex data into decisions.</span></h1>
+      <p>Engineer turned designer. I work closely with scientists and engineers to decide what’s worth showing before deciding how it looks.</p>
+      <div class="timeline">
+        <div><span class="mono teal">Now</span><strong>Zalando</strong><small>Market insights for brand partners</small></div>
+        <div><span class="mono">Before</span><strong>HashiCorp</strong><small>Vault plugin ecosystem</small></div>
+        <div><span class="mono">Earlier</span><strong>Placements.io · PowerApps</strong><small>Ad-ops tools, design systems, mobile</small></div>
+      </div>
+    </section>
+
+    <div class="head">
+      <div><div class="mono sq">Selected work</div><h2>Recent case studies</h2></div>
+      <span class="mono count">03 projects</span>
+    </div>
+
+    <a class="card feature" href="../market-insight.html">
+      <div class="media">
+        <span class="num">01</span>
+        <img src="../projects/market-insight/hero.png" alt="Market insights dashboard" />
+      </div>
+      <div>
+        <div class="mono teal">Zalando · 2026 · Product designer</div>
+        <h3>Market Insight</h3>
+        <p>Turning Zalando’s search and customer data into insight brand partners can act on — early enough to change what they buy.</p>
+        <div class="outcome"><b>OUTCOME</b>Heading into beta · a Partner Day highlight</div>
+      </div>
+    </a>
+
+    <div class="pair">
+      <a class="card" href="../copy-of-sponsorship-calendar.html">
+        <div class="media">
+          <span class="num">02</span>
+          <img src="../myportfolio/e8cbbe5c-9a5b-4ac0-955f-db9812ebf6fc/f4628f53-6451-48b5-a8ab-09f3bc9b776a_rwc_0x0x1776x1776x1776dc2f.png" alt="Vault plugin health screen" />
+        </div>
+        <div class="mono meta-line">HashiCorp · 2022–2024 · Lead designer</div>
+        <h3>Plugin Registry</h3>
+        <p>A three-year vision to move Vault’s bundled plugins into a registry, so upgrades get lighter and the ecosystem can grow.</p>
+      </a>
+      <a class="card" href="../pio-design-system.html">
+        <div class="media">
+          <span class="num">03</span>
+          <img src="../myportfolio/e8cbbe5c-9a5b-4ac0-955f-db9812ebf6fc/04fb4152-865c-465e-88da-7d81e320cd40_rwc_0x0x1040x1040x1040b8dd.png" alt="PIO design system cover" />
+        </div>
+        <div class="mono meta-line">Placements.io · 2020–2021 · Lead designer</div>
+        <h3>PIO Design System</h3>
+        <p>Replacing three years of one-off Bootstrap components with a shared style guide, pattern library, and front-end code.</p>
+      </a>
+    </div>
+
+    <div class="head plain">
+      <div><div class="mono sq">How I work</div><h2>Principles from recent projects</h2></div>
+    </div>
+    <div class="how">
+      <div><span class="mono teal">01</span><h4>Define the data first</h4><p>Every metric has to answer a concrete question. If it can’t, it doesn’t make it into the UI.</p></div>
+      <div><span class="mono teal">02</span><h4>Prototype early, and often</h4><p>A rough prototype surfaces disagreement faster than a precise description.</p></div>
+      <div><span class="mono teal">03</span><h4>Shape the problem</h4><p>Bring science, commercial, legal and engineering in early. Raise questions instead of waiting for specs.</p></div>
+    </div>
+
+    <div class="head plain">
+      <div><div class="mono sq">Archive</div><h2>Earlier work</h2></div>
+    </div>
+    <div class="list">
+      <a href="../calendar.html"><span class="mono">2020</span><strong>Sponsorship Calendar</strong><span>Availability and sell-through for online publishers</span><span class="mono">Placements.io</span><span class="arrow">→</span></a>
+      <a href="../ticket-inbox.html"><span class="mono">2021</span><strong>Ticket Inbox</strong><span>Owning the product space for campaign operations</span><span class="mono">Placements.io</span><span class="arrow">→</span></a>
+      <a href="../mobile-apps.html"><span class="mono">2016–18</span><strong>Mobile Apps</strong><span>PowerApps and consumer app designs</span><span class="mono">Various</span><span class="arrow">→</span></a>
+    </div>
+
+    <footer class="foot">
+      <div class="mono sq">Contact</div>
+      <h2>Building something data-heavy? <em>Let’s talk.</em></h2>
+      <div class="btns">
+        <a class="btn solid" href="../contact.html">About me</a>
+        <a class="btn" href="https://standardresume.co/r/kXLaWRpKR2Rg7jzDZPMSO" target="_blank" rel="noopener">Resume</a>
+      </div>
+      <div class="base mono"><span>© Yankun Zhao</span><span>Designed with data in mind</span></div>
+    </footer>
+  </div>
+  <div class="sample-tag">Sample · Direction C</div>
+</body>
+</html>
