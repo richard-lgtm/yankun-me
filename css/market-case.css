@@ -1,8 +1,8 @@
-.case-lead { display:grid; grid-template-columns:1fr 1fr; gap:6%; align-items:center; padding:clamp(2rem,5vw,5rem) 0 2.2rem }
-.case-lead h1 { font-size:clamp(3.1rem,6.6vw,6.3rem); margin:.18em 0 }
-.deck { font:normal clamp(1.45rem,2.4vw,2.25rem)/1.16 var(--serif); letter-spacing:-.025em; max-width:24ch }
+.case-heading { padding-block:clamp(1.8rem,4vw,4rem) 1.65rem }
+.case-heading h1 { font-size:clamp(3.2rem,7.8vw,7.4rem); margin:.12em 0 }
+.deck { font-size:clamp(1.05rem,2vw,1.5rem); color:var(--accent); text-wrap:balance }
 .summary,article p:not(.eyebrow),dd { color:#424a53 }
-.summary { margin-top:1.15rem; max-width:50ch }
+.summary { padding-block:1.5rem; font-size:clamp(1.05rem,1.7vw,1.4rem); text-wrap:pretty }
 figure { margin:0 }
 .zoom:has(img) { display:block; cursor:zoom-in }
 .zoom img { display:block; width:100%; height:auto }
@@ -44,7 +44,7 @@ dialog form { display:flex; justify-content:flex-end; margin-bottom:.5rem }
 dialog button { cursor:pointer; background:white; border:1px solid var(--rule); padding:.45rem .8rem }
 dialog img { display:block; max-width:100%; max-height:78vh; object-fit:contain; margin:auto }
 @media(max-width:760px) {
-  .case-lead,.reading { grid-template-columns:1fr; gap:1.3rem }
+  .reading { grid-template-columns:1fr; gap:1.3rem }
   .facts { grid-template-columns:1fr; gap:.85rem }
   .facts div { display:grid; grid-template-columns:5rem 1fr }
   .facts dd { margin:0 }
