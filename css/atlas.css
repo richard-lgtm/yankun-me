@@ -22,6 +22,13 @@ h1,h2,h3 { font-family: var(--serif); font-weight: normal }
 h1 { margin: 15px 0 25px; font-size: clamp(3.35rem, 6.5vw, 6rem); line-height: .99; letter-spacing: -.055em }
 h1 em { color: var(--accent) }
 .bio { max-width: 46ch; color: #414955; font-size: clamp(1rem, 1.4vw, 1.18rem) }
+.about-intro .bio p + p { margin-top:1em }
+.about-intro .bio a { color:var(--accent) }
+.about-portrait { display:block; width:min(100%,400px); justify-self:center; cursor:zoom-in }
+.about-portrait img { display:block; width:100%; height:auto }
+dialog[aria-label="Expanded portrait"] { border:1px solid var(--rule); background:var(--paper); color:var(--ink); max-width:94vw }
+dialog[aria-label="Expanded portrait"] form { display:flex; justify-content:space-between; gap:1rem; margin-bottom:.5rem }
+dialog[aria-label="Expanded portrait"] img { display:block; max-width:100%; max-height:75vh; object-fit:contain }
 .map { display: block; width: min(100%, 360px); height: auto; justify-self: end }
 .career, .cards { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 28px }
 .career { border-top: 1px solid var(--ink); padding: 18px 0 30px }
