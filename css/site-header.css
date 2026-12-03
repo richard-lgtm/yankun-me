@@ -1,0 +1,17 @@
+/* Global navigation for editorial and archived portfolio pages alike. */
+html { scrollbar-gutter:stable }
+.portfolio-header {
+  box-sizing:border-box; width:min(1120px,82%); margin:0 auto;
+  display:flex; align-items:center; justify-content:space-between;
+  padding:21px 0; border-bottom:1px solid #cecac1;
+}
+body.sheet > .portfolio-header { width:100% }
+.portfolio-header .brand { margin:0; color:#23242f; font:normal 1.35rem/1.2 var(--serif); text-decoration:none; letter-spacing:normal }
+.portfolio-header nav { display:flex; flex:0 0 auto; width:auto; padding:0; margin:0; gap:clamp(.85rem,2vw,2rem); align-items:center }
+.portfolio-header nav a {
+  color:#485775; font:600 .68rem/1.5 var(--sans); letter-spacing:.13em;
+  text-transform:uppercase; text-decoration:none; text-underline-offset:.22em;
+}
+.portfolio-header nav a:hover,.portfolio-header nav a[aria-current] { text-decoration:underline }
+.portfolio-header a:focus-visible { outline:2px solid #485775; outline-offset:4px }
+@media(max-width:800px) { .portfolio-header { width:min(1120px,90%) } }
