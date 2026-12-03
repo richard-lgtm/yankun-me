@@ -1,0 +1,23 @@
+.za-baseline { display:grid; grid-template-columns: minmax(0,1.4fr) minmax(0,1fr); align-items:center; gap:5% }
+.za-baseline figure { margin:0 }
+.za-baseline img { aspect-ratio: .62; object-fit:cover }
+.za-phone-pair { max-width:620px }
+.za-phone-pair img { aspect-ratio:1.04; object-fit:cover }
+.za-map { width:100%; table-layout:fixed; border-collapse:collapse; text-align:left; margin-block:1.6rem; font-size:clamp(.85rem,1.4vw,1.05rem) }
+.za-map caption,.za-results figcaption { text-align:left; font:normal 1.4rem/1.2 var(--serif); color:var(--ink); margin-bottom:.8rem }
+.za-map th,.za-map td { padding:.85em .55em; border-bottom:1px solid var(--rule); overflow-wrap:break-word }
+.za-map thead { background:#e4e9e7; color:var(--accent); font-size:.85em }
+.za-evidence { border-bottom:1px solid var(--rule); padding-bottom:.9rem }
+.za-results { max-width:42rem; padding:clamp(1rem,3vw,2rem); background:#ebece6 }
+.za-results figcaption { padding:0 }
+.za-results figcaption span { display:block; font:.8rem/1.5 var(--sans); color:var(--accent); margin-top:.4rem }
+.za-results ul { list-style:none; margin:0; padding:0 }
+.za-results li { margin-top:1.25rem }
+.za-results li div { display:flex; flex-wrap:wrap; align-items:baseline; gap:.3em .8em; font-size:.9rem }
+.za-results li strong { margin-left:auto }
+.za-results i { display:block; height:.5rem; background:#d7d6cf; margin-top:.4rem }
+.za-results i::after { content:""; display:block; width:var(--value); height:100%; background:var(--accent) }
+@media(max-width:600px) {
+  .za-baseline { grid-template-columns:1fr; gap:1rem }
+  .za-baseline figure { width:min(100%,230px); justify-self:center }
+}

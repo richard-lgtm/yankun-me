@@ -8,11 +8,12 @@
   <meta property="og:title" content="ZA Vision — Yankun Zhao"><meta property="og:image" content="projects/za-vision/card.webp">
   <link rel="icon" href="myportfolio/e8cbbe5c-9a5b-4ac0-955f-db9812ebf6fc/8abdf120-76df-4424-9877-5ece896edc01_carw_1x1x3271eb.png">
   <link rel="stylesheet" href="css/atlas.css"><link rel="stylesheet" href="css/type.css"><link rel="stylesheet" href="css/market-case.css">
+  <link rel="stylesheet" href="css/za-vision.css">
 </head>
 <body id="top">
 <header class="top sheet"><a class="brand" href="index.html">Yankun Zhao</a><nav aria-label="Main"><a href="work.html#work">Work</a><a href="contact.html">About</a><a href="https://standardresume.co/r/kXLaWRpKR2Rg7jzDZPMSO">Résumé</a></nav></header>
 <main>
-<section class="project-opening sheet" aria-labelledby="case-title"><header><p class="eyebrow">02 / Zalando · AI shopping</p><h1 id="case-title">ZA <em>Vision</em></h1><p class="project-question">What if a shopping assistant could start with what you already own?</p><p class="bio">I worked with designers in China and Europe on a one-year vision for Zalando Assistant: a place to build an outfit, compare options, or start a search with a photo.</p></header>
+<section class="project-opening sheet" aria-labelledby="case-title"><header><p class="eyebrow">02 / Zalando · AI shopping</p><h1 id="case-title">ZA <em>Vision</em></h1><p class="project-question">Why start with a blank chat when the shopper already has a starting point?</p><p class="bio">I worked with designers in China and Europe on a one-year vision for Zalando Assistant. Instead of asking shoppers to explain everything in words, we explored how they could start with their own trousers, two shoes they’d viewed, or a photo they liked.</p></header>
 <figure><a class="zoom" href="projects/za-vision/hero.png"><img src="projects/za-vision/card.webp" width="1690" height="1300" alt="Outfit building and trail-shoe comparison in Zalando Assistant"></a><figcaption>02 / Outfit building and trail-shoe comparison in Zalando Assistant</figcaption></figure>
 </section>
 <dl class="facts sheet">
@@ -27,35 +28,41 @@
 <a href="#outcome">04 &nbsp; What changed</a>
 </nav></aside><article>
 <section id="challenge"><p class="eyebrow">01 / The challenge</p><h2>A chat box asked shoppers to do the work.</h2>
-<p>More than two years after launch, Zalando Assistant still struggled to attract sustained traffic. Suggested prompts made it easy to start a conversation, but a shopper choosing between shoes or styling trousers still had to describe the task in words.</p>
-<figure><a class="zoom" href="projects/za-vision/assistant-today.png"><img loading="lazy" src="projects/za-vision/assistant-today.png" width="1400" height="840" alt="The original Assistant with suggested prompts"></a><figcaption>The original Assistant with suggested prompts</figcaption></figure>
-<figure><a class="zoom" href="projects/za-vision/process.png"><img loading="lazy" src="projects/za-vision/process.png" width="2000" height="1194" alt="Design process from discovery to delivery"></a><figcaption>Design process from discovery to delivery</figcaption></figure>
+<div class="za-baseline"><div><p>More than two years after launch, Zalando Assistant still struggled to attract sustained traffic. Its suggested prompts offered a way into a conversation, but not into the shopping task already underway.</p>
+<p>Consider someone choosing between two trail shoes. They’ve already found the products. Asking them to start a chat means asking them to explain a choice the product pages could show directly.</p></div>
+<figure><a class="zoom" href="projects/za-vision/assistant-today.png"><img loading="lazy" src="projects/za-vision/assistant-today.png" width="1400" height="840" alt="The original Assistant opening with a greeting, suggested prompts and a message field"></a><figcaption>Before / The first decision was what to ask.</figcaption></figure></div>
 </section>
 <section id="research"><p class="eyebrow">02 / Finding the opportunity</p><h2>Look at the shopping task, not just the chat.</h2>
 <p>Our China and Europe teams compared shopping experiences across both markets. I mapped how Douyin, Taobao, JD, Walmart, Amazon and ChatGPT supported a shopper from discovery to decision.</p>
-<figure><a class="zoom" href="projects/za-vision/cn-eu-board.png"><img loading="lazy" src="projects/za-vision/cn-eu-board.png" width="1400" height="658" alt="China and Europe research board"></a><figcaption>China and Europe research board</figcaption></figure>
-<figure><a class="zoom" href="projects/za-vision/competitive.png"><img loading="lazy" src="projects/za-vision/competitive.png" width="1400" height="950" alt="Shopping assistant comparison across six platforms"></a><figcaption>Shopping assistant comparison across six platforms</figcaption></figure>
-<p>Three patterns stood out: build around a piece someone owns, compare products side by side, and accept a photo or voice input when typing is awkward.</p>
-<figure><a class="zoom" href="projects/za-vision/patterns.png"><img loading="lazy" src="projects/za-vision/patterns.png" width="1400" height="288" alt="Three opportunities: wardrobe, comparison and multimodal input"></a><figcaption>Three opportunities: wardrobe, comparison and multimodal input</figcaption></figure>
-<p>I prepared a cross-region workshop and drew storyboards to test where an assistant might be useful in an ordinary shopping trip. That shifted our question from “What should ZA say?” to “What should the shopper be able to do next?”</p>
-<figure><a class="zoom" href="projects/za-vision/storyboards.png"><img loading="lazy" src="projects/za-vision/storyboards.png" width="1400" height="296" alt="Workshop storyboards exploring where ZA could help"></a><figcaption>Workshop storyboards exploring where ZA could help</figcaption></figure>
+<p>Wardrobe styling, comparison tables and image or voice input looked like three separate features. In the storyboards I drew for our cross-region workshop, they had something in common: each let the shopper bring something to the conversation instead of starting from scratch.</p>
+<table class="za-map"><caption>From research pattern to design choice</caption><thead><tr><th scope="col">Starting point</th><th scope="col">Shopper’s question</th><th scope="col">Canvas response</th></tr></thead><tbody>
+<tr><th scope="row">My trousers</th><td>What goes with these?</td><td>An outfit I can edit</td></tr>
+<tr><th scope="row">Two trail shoes</th><td>Which suits my trip?</td><td>A side-by-side comparison</td></tr>
+<tr><th scope="row">A wedding photo</th><td>How do I find this look?</td><td>Styles matched to the photo</td></tr>
+</tbody></table>
+<details class="za-evidence"><summary>See the research and workshop materials</summary>
+<ul><li><a class="zoom" href="projects/za-vision/process.png">Design process overview</a></li><li><a class="zoom" href="projects/za-vision/cn-eu-board.png">China and Europe research board</a></li><li><a class="zoom" href="projects/za-vision/competitive.png">Six-platform comparison</a></li><li><a class="zoom" href="projects/za-vision/patterns.png">Three opportunity patterns</a></li><li><a class="zoom" href="projects/za-vision/storyboards.png">Workshop storyboards</a></li></ul></details>
 </section>
 <section id="design"><p class="eyebrow">03 / Design decisions</p><h2>Give the shopper a surface they can change.</h2>
-<p>We called it the Canvas. Instead of returning another list in the chat, the assistant could assemble an outfit, a comparison or a style board around the task at hand.</p>
-<figure><a class="zoom" href="projects/za-vision/canvas.png"><img loading="lazy" src="projects/za-vision/canvas.png" width="1400" height="587" alt="Canvas concepts for outfits, comparisons, boards and live shopping"></a><figcaption>Canvas concepts for outfits, comparisons, boards and live shopping</figcaption></figure>
+<p>We called it the Canvas. Instead of describing an outfit in chat, ZA could show one and let the shopper change it. For someone choosing between products, the same space could become a comparison table.</p>
+<figure><a class="zoom" href="projects/za-vision/canvas.png"><img loading="lazy" src="projects/za-vision/canvas.png" width="1400" height="587" alt="Canvas concepts for outfits, comparisons, boards and live shopping"></a><figcaption>Vision study / One assistant, different surfaces. The three examples below show how a shopper could use them.</figcaption></figure>
 <h3>Build around the trousers, not a blank prompt.</h3>
 <p>An outfit gives the shopper something concrete to react to. They can swap a piece, edit a tag or follow a suggestion without describing their wardrobe again.</p>
-<figure><a class="zoom" href="projects/za-vision/dynamic-content.png"><img loading="lazy" src="projects/za-vision/dynamic-content.png" width="1400" height="914" alt="Outfit Canvas with editable tags and follow-up suggestions"></a><figcaption>Outfit Canvas with editable tags and follow-up suggestions</figcaption></figure>
+<figure><a class="zoom" href="projects/za-vision/dynamic-content.png"><img loading="lazy" src="projects/za-vision/dynamic-content.png" width="1400" height="914" alt="Outfit Canvas with editable tags and follow-up suggestions"></a><figcaption>Refine / The trousers stay fixed while the rest of the outfit can change.</figcaption></figure>
 <h3>Compare shoes for a particular trip.</h3>
 <p>For a wet, rocky trail in Peru, waterproofing and support matter more than a generic ranking. The Canvas lines up the shoes the shopper already viewed on those attributes.</p>
-<figure><a class="zoom" href="projects/za-vision/comparison.png"><img loading="lazy" src="projects/za-vision/comparison.png" width="1400" height="840" alt="Trail shoes compared side by side for a trip to Peru"></a><figcaption>Trail shoes compared side by side for a trip to Peru</figcaption></figure>
+<figure class="za-phone-pair"><a class="zoom" href="projects/za-vision/comparison.png"><img loading="lazy" src="projects/za-vision/comparison.png" width="1400" height="840" alt="Trail shoes compared side by side for a trip to Peru"></a><figcaption>Compare / The shortlist carries over from the product page; the trip determines which attributes matter.</figcaption></figure>
 <h3>Start with a photo when words fall short.</h3>
 <p>A wedding photo can communicate a silhouette, fabric and palette in one step. The concept makes that interpretation visible alongside matching dresses and outfits.</p>
-<figure><a class="zoom" href="projects/za-vision/multimodality.png"><img loading="lazy" src="projects/za-vision/multimodality.png" width="1400" height="840" alt="Photo-led search, from a wedding reference to matching dresses"></a><figcaption>Photo-led search, from a wedding reference to matching dresses</figcaption></figure>
+<figure class="za-phone-pair"><a class="zoom" href="projects/za-vision/multimodality.png"><img loading="lazy" src="projects/za-vision/multimodality.png" width="1400" height="840" alt="Photo-led search, from a wedding reference to matching dresses"></a><figcaption>Discover / Showing how ZA read the photo gives the shopper a chance to correct its interpretation.</figcaption></figure>
 </section>
 <section id="outcome"><p class="eyebrow">04 / What changed</p><h2>The first releases reached more shoppers.</h2>
-<p>The one-year vision was broader than the first release. As the team introduced pieces of it into the live Assistant, monthly visiting users rose from 3.6 million to 4.1 million.</p>
-<div class="decision"><span class="eyebrow">Early product signals</span><p>Monthly engaged users rose from <strong>312K to 375K</strong> (+20%). GMVAR moved from <strong>216K to 248K</strong> (+15%). These were Assistant-level results, not separate tests of each concept.</p></div>
+<p>As the team introduced the first pieces of the vision, the number of people engaging with the Assistant grew faster than the number visiting it. These are results for the Assistant as a whole; they don’t isolate the effect of any one concept.</p>
+<figure class="za-results"><figcaption>Growth from the earlier baseline <span>Relative change · bars share a 0–20% scale</span></figcaption><ul>
+<li><div><b>Monthly visiting users</b><span>3.6M → 4.1M</span><strong>+14%</strong></div><i style="--value:70%" aria-hidden="true"></i></li>
+<li><div><b>Monthly engaged users</b><span>312K → 375K</span><strong>+20%</strong></div><i style="--value:100%" aria-hidden="true"></i></li>
+<li><div><b>GMVAR</b><span>216K → 248K</span><strong>+15%</strong></div><i style="--value:75%" aria-hidden="true"></i></li>
+</ul></figure>
 </section>
 <a class="next" href="copy-of-sponsorship-calendar.html"><span class="eyebrow">Next case study / 03</span><strong>Plugin Registry →</strong></a></article></div></main>
 <footer class="sheet"><a href="work.html#work">All work</a><a href="#top">Back to top ↑</a></footer>
