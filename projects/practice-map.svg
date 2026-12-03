@@ -1,11 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 270" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 270" role="img" aria-labelledby="title desc">
   <title id="title">Three layers of my design practice</title>
   <desc id="desc">AI commerce and developer tools rest on an engineering foundation.</desc>
   <defs>
     <pattern id="dots" width="12" height="12" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".7" fill="#bcbcaf"/></pattern>
     <pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(32)"><path d="M0 0v6" stroke="#92a99e" stroke-width="1"/></pattern>
   </defs>
-  <rect x="10" y="12" width="336" height="233" fill="url(#dots)" opacity=".55"/>
+  <rect x="10" y="12" width="370" height="233" fill="url(#dots)" opacity=".55"/>
   <g stroke-linejoin="round" stroke-width="1.25">
     <path d="M39 163l81-40 83 40-81 41z" fill="#d2dfd4" stroke="#47685b"/>
     <path d="M39 163l81-40 83 40-81 41z" fill="url(#hatch)"/>

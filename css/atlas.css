@@ -29,7 +29,9 @@ h1 em { color: var(--accent) }
 dialog[aria-label="Expanded portrait"] { border:1px solid var(--rule); background:var(--paper); color:var(--ink); max-width:94vw }
 dialog[aria-label="Expanded portrait"] form { display:flex; justify-content:space-between; gap:1rem; margin-bottom:.5rem }
 dialog[aria-label="Expanded portrait"] img { display:block; max-width:100%; max-height:75vh; object-fit:contain }
-.map { display: block; width: min(100%, 360px); height: auto; justify-self: end }
+.home-intro { grid-template-columns:minmax(0,1.35fr) minmax(0,1fr); gap:4%; }
+.home-intro h1 { font-size:clamp(2.5rem,4.7vw,4.5rem); line-height:1.04; letter-spacing:-.045em; text-wrap:balance }
+.map { display:block; width:min(100%,470px); height:auto; justify-self:end }
 .career, .cards { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 28px }
 .career { border-top: 1px solid var(--ink); padding: 18px 0 30px }
 .career strong,.career span { display: block }
@@ -47,10 +49,10 @@ footer { border-block: 1px solid var(--rule); margin-bottom: 20px }
   .cards { gap: 16px }
 }
 @media(max-width: 640px) {
-  .intro,.cards { grid-template-columns: 1fr }
+  .intro,.home-intro,.cards { grid-template-columns: 1fr }
   h1 { font-size: clamp(2.8rem, 9.8vw, 4.1rem) }
   .intro { padding: 38px 0 16px; gap: 12px }
-  .map { width: min(230px, 77%); justify-self: center }
+  .map { width: min(315px, 86%); justify-self: center }
   .career { gap: 14px; grid-template-columns: 1fr }
   .career div { display: grid; grid-template-columns: 5rem 1fr }
   .career strong { margin-top: 0 }
