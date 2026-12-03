@@ -16,12 +16,12 @@
     <header class="case-heading sheet"><p class="eyebrow">Case study 01 / Zalando &nbsp;·&nbsp; Partner tools</p>
       <h1 id="case-title">Market Insight</h1>
       <p class="deck">What should we reorder this week? What should we stock next season?</p></header>
-    <figure class="cover"><a href="projects/market-insight/hero.png" class="zoom"><img src="projects/market-insight/dashboard-panorama.webp" width="2520" height="840" alt="Detail of the zDirect dashboard comparing trending jacket searches with the products shoppers clicked most"></a><figcaption class="sheet">01 / Shopper demand in zDirect · Select to view the full dashboard</figcaption></figure>
-    <p class="summary sheet">I designed Market Insight for two decisions that run on different clocks: a trader responding to a dip in weekly sales, and a merchandiser choosing which pieces of a collection to offer on Zalando next season.</p>
+    <figure class="cover"><a href="projects/market-insight/dashboard.png" class="zoom"><img src="projects/market-insight/dashboard.png" width="2880" height="2575" alt="Market Insights dashboard with trending jacket searches, top-clicked products, and assortment opportunities"></a><figcaption class="sheet">Product view / Shopper demand in zDirect · Select to inspect the full dashboard</figcaption></figure>
+    <p class="summary sheet">Market Insight turns Zalando’s search and customer data into buying decisions for brand partners. I designed it for two moments: a trader adjusting stock this week, and a merchandiser choosing next season’s assortment.</p>
   </section>
   <dl class="facts sheet">
-    <div><dt>My role</dt><dd>Product designer<br>Framing, prototyping &amp; validation</dd></div>
-    <div><dt>Team</dt><dd>1 designer, 1 PM, 2 applied scientists, 3 engineers</dd></div>
+    <div><dt>My role</dt><dd>Product designer: problem framing, use cases, prototypes, partner validation, detailed design, and data quality</dd></div>
+    <div><dt>Team</dt><dd>1 designer, 1 product manager in Europe, 2 applied scientists, 3 engineers</dd></div>
     <div><dt>Phase</dt><dd>March–September 2026<br>First release (M1) · Pre-beta validation</dd></div>
   </dl>
   <div class="reading sheet">
@@ -34,23 +34,33 @@
       </section>
       <section id="research"><p class="eyebrow">02 / Finding the scope</p><h2>Six concepts helped us choose what not to build.</h2>
         <p>We brought low-fidelity concepts for diagnostics, competitor analysis, trends, and pricing into partner interviews. Trends and competitor comparisons stood out. That still left a choice: follow social-media signals, or show what shoppers were already doing on Zalando?</p>
-        <figure><a class="zoom" href="projects/market-insight/exploration.png"><img loading="lazy" src="projects/market-insight/exploration.png" alt="Three rounds of concepts moving from broad exploration to a category-level view"></a><figcaption>02 / Early concepts used in partner interviews</figcaption></figure>
-        <div class="decision"><span class="eyebrow">Scope decision</span><p>For the first release, we chose Zalando’s own signals and a specific unit of comparison: the article type. That let us answer a buying question within the release window, without having to reconcile two different sources of demand.</p></div>
+        <div class="screen-series" aria-label="Three stages of exploration">
+          <figure><a class="zoom" href="projects/market-insight/concepts.png"><img loading="lazy" width="1200" height="540" src="projects/market-insight/concepts.png" alt="Low-fidelity concepts for comparing performance, supply, and trends"></a><figcaption><strong>Diverge.</strong> Test which partner questions are worth answering.</figcaption></figure>
+          <figure><a class="zoom" href="projects/market-insight/trend-exploration.png"><img loading="lazy" width="2169" height="972" src="projects/market-insight/trend-exploration.png" alt="Exploration comparing rising and declining styles"></a><figcaption><strong>Validate.</strong> Explore trends and competitor comparisons with partners.</figcaption></figure>
+          <figure><a class="zoom" href="projects/market-insight/category-exploration.png"><img loading="lazy" width="2440" height="1096" src="projects/market-insight/category-exploration.png" alt="Category-level prototype with market signals and peer comparisons"></a><figcaption><strong>Converge.</strong> Anchor the analysis in one article type.</figcaption></figure>
+        </div>
+        <div class="decision"><span class="eyebrow">Scope decision</span><p>To meet the first-release timeline, we chose Zalando’s own platform signals over social-media trends. We focused on the level-three category, or article type: specific enough to compare a brand’s jacket assortment with demand for jackets across the platform.</p></div>
       </section>
       <section id="design"><p class="eyebrow">03 / Design decisions</p><h2>Two starting points. One diagnosis.</h2>
         <p>Making both roles start from a sales report would have buried the merchandiser’s use case. Instead, the trader enters from the weekly sales table; the merchandiser enters from a market overview during quarterly season planning. Both need the same comparison once they pick an article type.</p>
-        <figure class="route"><div class="paths"><div><span class="eyebrow">Platform trader / weekly review</span><b>Start with a drop</b><span>Compare a declining category with the market to decide whether to shift stock, expedite a shipment, or reorder.</span></div><div><span class="eyebrow">Platform merchandiser / quarterly planning</span><b>Start with a gap</b><span>Look for growing article types, rising attributes, and gaps in supply. Choose the pieces of the brand’s collection that best match demand.</span></div></div><div class="destination"><span class="eyebrow">Shared destination</span><b>Article-type diagnosis</b><span>Market context → Peer comparison → Product trends</span></div><figcaption>03 / A bottom-up trading review and a top-down planning workflow</figcaption></figure>
+        <figure class="route"><div class="paths"><div><span class="eyebrow">Platform trader / weekly review</span><b>Start with a drop</b><span>Compare a declining category with the market to decide whether to shift stock, expedite a shipment, or reorder.</span></div><div><span class="eyebrow">Platform merchandiser / quarterly planning</span><b>Start with a gap</b><span>Look for growing article types, rising attributes, and gaps in supply. Choose the pieces of the brand’s collection that best match demand.</span></div></div><div class="destination"><span class="eyebrow">Shared destination</span><b>Article-type diagnosis</b><span>Market context → Peer comparison → Product trends</span></div><figcaption>Partner workflows / A bottom-up trading review and a top-down planning workflow</figcaption></figure>
+        <h3>Put diagnosis inside the weekly review.</h3>
+        <p>A trader might notice outerwear sales falling or an item selling out too quickly. A link from that row keeps the article type in view while the trader checks whether the change is specific to the brand or part of a wider shift.</p>
+        <figure><a class="zoom" href="projects/market-insight/trader-entry.png"><img loading="lazy" src="projects/market-insight/trader-entry.png" width="1156" height="536" alt="Wireframe linking the outerwear row in Sales Performance to its article-type diagnosis"></a><figcaption>Trader entry / From the brand’s sales table to market context</figcaption></figure>
         <h3>Give planning its own front door.</h3>
         <p>On the Market Insights homepage, the merchandiser can scan trending searches and opportunities by article type without first choosing a product from their own sales table. Opening an opportunity brings them to the trends and diagnosis view, where they can check whether it fits their collection.</p>
-        <figure><a class="zoom" href="projects/market-insight/merchandiser-flow.png"><img loading="lazy" src="projects/market-insight/merchandiser-flow.png" width="1138" height="526" alt="Wireframe linking an opportunity card on the Market Insights homepage to an article-type view with peer comparisons and market trends"></a><figcaption>04 / The planning path, from a platform opportunity to an article-type comparison</figcaption></figure>
+        <figure><a class="zoom" href="projects/market-insight/merchandiser-flow.png"><img loading="lazy" src="projects/market-insight/merchandiser-flow.png" width="1138" height="526" alt="Wireframe linking an opportunity card on the Market Insights homepage to an article-type view with peer comparisons and market trends"></a><figcaption>Merchandiser entry / The planning path, from a platform opportunity to an article-type comparison</figcaption></figure>
         <h3>Choose the question before the metric.</h3>
-        <p>I worked with the applied scientists to decide which numbers belonged in the interface. Search volume can show interest; sell-through answers a different question about stock. We used change rates and percentile ranks instead of sensitive absolute volumes, and agreed on a time window, refresh cadence, and visible “data as of” label.</p>
+        <p>I worked with the applied scientists to match each metric to a question. Search volume shows what attracts interest, add-to-cart rate indicates intent, and sell-through shows how stock is moving. To make comparison useful without revealing sensitive volumes, we used change rates and percentile ranks. A common time window, refresh cadence, and visible “data as of” date kept the comparisons consistent.</p>
         <h3>Show the market before the products.</h3>
         <p>The diagnosis starts with the market, then shows the brand against peers. Only then does it surface growing products and related measures. A trader can use that sequence to decide whether to shift stock from another channel, prioritize a shipment, or reorder.</p>
-        <figure><a class="zoom" href="projects/market-insight/final-design.png"><img loading="lazy" src="projects/market-insight/final-design.png" alt="Sales performance, article-type diagnosis, and the market overview in the final design"></a><figcaption>05 / Final screens · Select the image to inspect the details</figcaption></figure>
-        <details><summary>Explore the supporting design work</summary><ul>
-          <li><a class="zoom" href="projects/market-insight/process.png">Discover, define, develop, deliver</a></li><li><a class="zoom" href="projects/market-insight/trader-flow.png">The trader’s path from a declining category</a></li><li><a class="zoom" href="projects/market-insight/hierarchy.png">The three layers of the diagnosis page</a></li><li><a class="zoom" href="projects/market-insight/entry-points.png">Detailed entry-point map</a></li>
-        </ul></details>
+        <figure><a class="zoom" href="projects/market-insight/diagnosis-hierarchy.png"><img loading="lazy" width="1626" height="1170" src="projects/market-insight/diagnosis-hierarchy.png" alt="Annotated diagnosis page highlighting market context, brand performance versus peers, and trends with related product metrics"></a><figcaption>Diagnosis hierarchy / Each layer answers the next question a partner asks.</figcaption></figure>
+        <h3>The final screens</h3>
+        <div class="screen-series" aria-label="Final product screens">
+          <figure><a class="zoom" href="projects/market-insight/sales-performance.png"><img loading="lazy" width="1112" height="1146" src="projects/market-insight/sales-performance.png" alt="Final Sales Performance table with an insight link on a declining category"></a><figcaption><strong>Trader entry.</strong> Investigate a change in the sales table.</figcaption></figure>
+          <figure><a class="zoom" href="projects/market-insight/article-diagnosis.png"><img loading="lazy" width="1202" height="1256" src="projects/market-insight/article-diagnosis.png" alt="Final jacket diagnosis with peer insights, trends, and product attributes"></a><figcaption><strong>Shared diagnosis.</strong> Compare the brand with the market, then inspect the gap.</figcaption></figure>
+          <figure><a class="zoom" href="projects/market-insight/opportunities.png"><img loading="lazy" width="1286" height="1374" src="projects/market-insight/opportunities.png" alt="Final Market Insights overview with fast-growing article types"></a><figcaption><strong>Merchandiser entry.</strong> Find an opportunity before choosing stock.</figcaption></figure>
+        </div>
       </section>
       <section id="outcome"><p class="eyebrow">04 / What we learned</p><h2>Partners could name their next move.</h2>
         <p>In early validation, partners could describe what they would do after reading the page. The project also drew interest at September’s Partner Day. Of those two signals, the first told us more: partners could connect what they saw to a decision. It wasn’t yet evidence that they had changed their stock or increased sales.</p>
@@ -62,7 +72,7 @@
   </div>
 </main>
 <footer class="sheet"><a href="work.html#work">All work</a><a href="#top">Back to top ↑</a></footer>
-<dialog aria-label="Expanded case study image"><form method="dialog"><button autofocus>Close ×</button></form><img alt=""></dialog>
+<dialog aria-label="Expanded case study image"><form method="dialog"><a class="original" href="projects/market-insight/dashboard.png" target="_blank" rel="noopener">Open original image</a><button autofocus>Close ×</button></form><img alt=""></dialog>
 <script>
   const viewer = document.querySelector('dialog');
   document.querySelectorAll('a.zoom').forEach(link => link.addEventListener('click', event => {
@@ -71,6 +81,7 @@
     const image = viewer.querySelector('img');
     image.alt = link.querySelector('img')?.alt || link.textContent;
     image.src = link.href;
+    viewer.querySelector('.original').href = link.href;
     viewer.showModal();
   }));
   viewer.addEventListener('click', event => { if (event.target === viewer) viewer.close(); });
