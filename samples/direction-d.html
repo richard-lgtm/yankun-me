@@ -4,39 +4,42 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex">
 <title>Yankun Zhao · Practice atlas</title>
 <style>
-:root{color-scheme:dark;--sky:#111e28;--ink:#f6f1dc;--muted:#b0c2c6;--line:#45545b;--signal:#ddfa8a}
+:root{color-scheme:light;--sky:#faf8f0;--ink:#192f34;--muted:#465a5b;--line:#c5cec4;--signal:#206454;--panel:#edf0e3}
 *{box-sizing:border-box}body{margin:0;background:var(--sky);color:var(--ink);font:1rem/1.55 system-ui,sans-serif}
 .sheet{max-width:1450px;margin:auto;padding:0 clamp(20px,5vw,84px)}a{color:inherit;text-underline-offset:.25em}a:focus-visible{outline:2px solid var(--signal);outline-offset:4px}
 .top,footer,.cap{display:flex;justify-content:space-between;align-items:center;gap:12px}.top,footer{padding:21px 0;border-bottom:1px solid var(--line)}.top strong{font:500 1.4rem Georgia,serif}.top a,footer a{color:var(--muted)}
 .tag,.cap,.no{font:500 .72rem/1.4 ui-monospace,monospace;text-transform:uppercase;letter-spacing:.12em}.tag,.no{color:var(--signal)}
 .lead{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:6%;padding:clamp(35px,6vw,90px) 0}
 h1,h2,h3,p,figure{margin:0}h1{font:400 clamp(3.2rem,6.1vw,6.2rem)/.97 Georgia,serif;letter-spacing:-.055em;max-width:12ch;margin:18px 0 24px}h1 em{color:var(--signal)}
-.bio{color:var(--muted);max-width:49ch}.chart{background-color:#182833;background-image:radial-gradient(#55636a 1px,transparent 1px);background-size:18px 18px;border:1px solid var(--line);border-radius:8px;overflow:hidden}
-.cap{padding:12px 16px;color:var(--muted);background:#182833}.chart svg{display:block;width:100%;height:auto}.chart text{font:14px ui-monospace,monospace;fill:var(--ink)}.chart .node{fill:var(--signal);stroke:var(--sky);stroke-width:3}
-.current,.work{border-top:1px solid var(--line);padding:30px 0 42px}.current{display:grid;grid-template-columns:1fr 1.45fr 1.45fr;gap:30px}.current p,.work small{color:var(--muted)}
+.bio{color:var(--muted);max-width:55ch}.chart{background-color:var(--panel);background-image:radial-gradient(#b4c3b4 1px,transparent 1px);background-size:18px 18px;border:1px solid var(--line);overflow:hidden}
+.cap{padding:12px 16px;color:var(--muted);background:var(--panel);border-bottom:1px solid var(--line)}.chart svg{display:block;width:100%;height:auto}.chart text{font:16px Georgia,serif;fill:var(--ink)}.chart .node{fill:var(--signal);stroke:var(--sky);stroke-width:3}
+.work{border-top:1px solid var(--line);padding:24px 0 42px}
 h2{font:400 clamp(1.7rem,2.6vw,2.8rem)/1.12 Georgia,serif;margin:8px 0 18px}h3{font-size:1.04rem;margin-bottom:8px}
-.work a{display:grid;grid-template-columns:3em 1fr 1fr auto;align-items:baseline;gap:16px;padding:20px 0;border-top:1px solid var(--line);text-decoration:none}.work a:hover b{color:var(--signal)}.work b{font:400 1.6rem Georgia,serif}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,2.4vw,36px)}.card{display:block;text-decoration:none}.card:hover h3{text-decoration:underline;text-underline-offset:.15em}
+.card img{display:block;width:100%;aspect-ratio:1.75;object-fit:cover;object-position:center 36%;background:var(--panel);margin-bottom:14px;border:1px solid var(--line)}
+.card h3{font:400 clamp(1.6rem,2.3vw,2.3rem)/1.1 Georgia,serif;margin:8px 0}.card p{color:var(--muted);max-width:42ch}
+.archive{border-top:1px solid var(--line);padding:24px 0 32px}.archive nav{display:flex;flex-wrap:wrap;gap:10px 24px}
 footer{border-block:1px solid var(--line);margin-bottom:20px}
-@media(max-width:750px){.lead,.current{grid-template-columns:1fr}.lead{gap:28px}.current{gap:15px}.work a{grid-template-columns:2em 1fr auto}.work small{grid-column:2;grid-row:auto}.work i{grid-column:3;grid-row:1}.cap{font-size:.64rem}}
+@media(max-width:750px){.lead,.cards{grid-template-columns:1fr;gap:26px}.lead{padding:32px 0}.cap{font-size:.64rem}.chart{max-width:440px}}
 </style>
 </head>
 <body><div class="sheet">
 <header class="top"><strong>Yankun Zhao</strong><a href="../contact.html">About Yankun ↗</a></header>
-<main><section class="lead"><div><span class="tag">Practice atlas &nbsp; / &nbsp; Shenzhen</span>
-<h1>Design for <em>both sides</em> of commerce.</h1>
-<p class="bio">I’m a senior product designer at Zalando. I work on how shoppers discover products with an AI agent, and how sellers use data to decide what to do next.</p></div>
-<figure class="chart"><figcaption class="cap"><span>Field map / Zalando</span><span>Fig. 01</span></figcaption>
-<svg viewBox="0 0 470 280" role="img" aria-labelledby="map-title"><title id="map-title">A map of three areas of design work: shopping agent, seller AI, and live commerce.</title>
-<g fill="none" stroke="#718984" stroke-width="1"><ellipse cx="227" cy="145" rx="162" ry="80" transform="rotate(-16 227 145)"/><ellipse cx="227" cy="145" rx="106" ry="98" stroke-dasharray="3 7"/><path d="M75 186L227 145 332 68M227 145l65 73" stroke="#ddfa8a"/></g>
+<main><section class="lead"><div><span class="tag">Yankun Zhao &nbsp; / &nbsp; Senior product designer</span>
+<h1>Engineer turned <em>designer.</em></h1>
+<p class="bio">I’ve spent 10+ years designing tools for people doing complex work. At Placements.io, I built a design system for advertising teams. At HashiCorp, I designed tools for Vault developers. At Zalando, I lead seller-facing design and co-created the vision for an AI shopping agent with design partners in Europe.</p></div>
+<figure class="chart"><figcaption class="cap"><span>Field map / My practice</span><span>Fig. 01</span></figcaption>
+<svg viewBox="0 0 470 260" role="img" aria-labelledby="map-title"><title id="map-title">A map connecting design systems, developer tools, and commerce AI.</title>
+<g fill="none" stroke="#80988a" stroke-width="1"><ellipse cx="227" cy="145" rx="162" ry="80" transform="rotate(-16 227 145)"/><ellipse cx="227" cy="145" rx="106" ry="98" stroke-dasharray="3 7"/><path d="M75 186L227 145 332 68M227 145l65 73" stroke="var(--signal)"/></g>
 <circle class="node" cx="75" cy="186" r="7"/><circle class="node" cx="332" cy="68" r="7"/><circle class="node" cx="292" cy="218" r="7"/>
-<circle cx="227" cy="145" r="14" fill="#182833" stroke="#ddfa8a"/><circle cx="227" cy="145" r="4" fill="#ddfa8a"/>
-<text x="43" y="215">Seller AI</text><text x="271" y="48">Shopping agent</text><text x="267" y="247">Live commerce</text></svg></figure></section>
-<section class="current"><div><span class="tag">01 / Current practice</span><h2>Two perspectives</h2></div>
-<div><h3>For shoppers</h3><p>I co-created the AI shopping assistant vision with design partners in Europe, exploring conversation as a way to discover products.</p></div>
-<div><h3>For sellers</h3><p>I led design for Sales Performance and Market Insights, helping brand partners interpret performance, trends and competitive benchmarks.</p></div></section>
-<section class="work"><span class="tag">02 / Project index</span><h2>Selected case studies</h2>
-<a href="../market-insight.html"><span class="no">01</span><b>Market Insight</b><small>Zalando · Seller intelligence</small><i aria-hidden="true">↗</i></a>
-<a href="../copy-of-sponsorship-calendar.html"><span class="no">02</span><b>Plugin Registry</b><small>HashiCorp · Developer tools</small><i aria-hidden="true">↗</i></a>
-<a href="../pio-design-system.html"><span class="no">03</span><b>PIO Design System</b><small>Placements.io · Design systems</small><i aria-hidden="true">↗</i></a>
+<circle cx="227" cy="145" r="14" fill="var(--panel)" stroke="var(--signal)"/><circle cx="227" cy="145" r="4" fill="var(--signal)"/>
+<text x="32" y="213">Design systems</text><text x="280" y="48">Commerce AI</text><text x="256" y="243">Developer tools</text></svg></figure></section>
+<section class="work"><span class="tag">Project index / 01—03</span><h2>Selected work</h2>
+<div class="cards">
+<a class="card" href="../market-insight.html"><img src="../projects/market-insight/hero.png" alt="Market Insights dashboard"><span class="no">01 / Zalando</span><h3>Market Insight ↗</h3><p>Helping brand partners see what shoppers search for before deciding what to stock.</p></a>
+<a class="card" href="../copy-of-sponsorship-calendar.html"><img src="../myportfolio/e8cbbe5c-9a5b-4ac0-955f-db9812ebf6fc/f4628f53-6451-48b5-a8ab-09f3bc9b776a_rwc_0x0x1776x1776x1776dc2f.png" alt="Vault plugin health dashboard"><span class="no">02 / HashiCorp</span><h3>Plugin Registry ↗</h3><p>Designing a way for platform engineers to manage Vault plugins independently of Vault upgrades.</p></a>
+<a class="card" href="../pio-design-system.html"><img src="../myportfolio/e8cbbe5c-9a5b-4ac0-955f-db9812ebf6fc/04fb4152-865c-465e-88da-7d81e320cd40_rwc_0x0x1040x1040x1040b8dd.png" alt="PIO style guide"><span class="no">03 / Placements.io</span><h3>PIO Design System ↗</h3><p>Replacing one-off interface components with a shared style guide, pattern library and front-end code.</p></a>
+</div></section>
+<section class="archive"><span class="tag">Archive / 04—06</span><h2>Earlier work</h2><nav aria-label="Earlier projects"><a href="../calendar.html">Sponsorship Calendar</a><a href="../ticket-inbox.html">Ticket Inbox</a><a href="../mobile-apps.html">Mobile Apps</a></nav>
 </section></main><footer><span class="tag">Direction D / Practice atlas</span><a href="direction-e.html">See E →</a></footer>
 </div></body></html>
