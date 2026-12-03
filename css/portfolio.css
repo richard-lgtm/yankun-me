@@ -1,0 +1,50 @@
+.project-covers .project-cover {
+  margin-bottom: 36px; }
+
+.project-cover .details-wrap {
+  height: auto;
+  left: auto;
+  opacity: 1;
+  padding-bottom: 0;
+  padding-top: 20px;
+  position: static;
+  -webkit-transform: none;
+  transform: none; }
+
+.project-cover .details-inner {
+  padding: 0; }
+
+.project-cover .title {
+  color: #4B5673;
+  font-family: cmpz;
+  font-size: 28px;
+  font-weight: 300;
+  line-height: 34px;
+  text-align: left; }
+
+.project-cover .description {
+  color: #959BA9;
+  font-size: 16px;
+  line-height: 22px;
+  padding-top: 6px;
+  text-align: left; }
+
+.project-cover:hover .cover-image:after,
+.project-cover.touch-hover .cover-image:after {
+  opacity: 0.06; }
+
+@media (max-width: 932px) {
+  .project-covers .project-cover {
+    margin-bottom: 24px; }
+  .project-cover .details-wrap {
+    padding-top: 14px; }
+  .project-cover .details-inner {
+    padding: 0 3%; }
+  .project-cover .title {
+    font-size: 22px;
+    line-height: 28px; }
+  .project-cover .description {
+    display: block;
+    font-size: 14px;
+    line-height: 20px;
+    padding-top: 4px; } }
