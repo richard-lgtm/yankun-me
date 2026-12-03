@@ -1,340 +1,75 @@
-<!DOCTYPE HTML>
-<html lang="en-US">
+<!doctype html>
+<html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-      <meta name="description"  content="End-to-end Design, Partner Insights" />
-      <meta name="twitter:card"  content="summary_large_image" />
-      <meta name="twitter:site"  content="@AdobePortfolio" />
-      <meta  property="og:title" content="Yankun Zhao - Market Insight" />
-      <meta  property="og:description" content="End-to-end Design, Partner Insights" />
-      <meta  property="og:image" content="projects/market-insight/cover.png" />
-      <meta name="robots"  content="noindex" />
-        <link rel="icon" href="myportfolio/e8cbbe5c-9a5b-4ac0-955f-db9812ebf6fc/8abdf120-76df-4424-9877-5ece896edc01_carw_1x1x3271eb.png?h=e35dc2f5bce2cc8b5fbc114d232a71af" />
-        <link rel="apple-touch-icon" href="myportfolio/e8cbbe5c-9a5b-4ac0-955f-db9812ebf6fc/2a28f5f0-ea1d-49d1-8ab9-2a1cfb6df113_carw_1x1x18094a9.png?h=01cca3e708021eda5ef2bcf89db6d52c" />
-      <link rel="stylesheet" href="dist/css/main.css" type="text/css" />
-      <link rel="stylesheet" href="myportfolio/e8cbbe5c-9a5b-4ac0-955f-db9812ebf6fc/1dd7f95a0b4144adc835a8e0d49b63ce17484966728afb.css?h=084efbcb009f3e1b007613ce36d0d20e" type="text/css" />
-    <link rel="canonical" href="market-insight.html" />
-      <title>Yankun Zhao - Market Insight</title>
-  <link rel="stylesheet" href="css/type.css">
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Market Insight — Yankun Zhao</title>
+  <meta name="description" content="How I designed Market Insight in Zalando’s zDirect to help brand partners decide what to stock.">
+  <meta property="og:title" content="Market Insight — Yankun Zhao"><meta property="og:image" content="projects/market-insight/card.webp">
+  <link rel="icon" href="myportfolio/e8cbbe5c-9a5b-4ac0-955f-db9812ebf6fc/8abdf120-76df-4424-9877-5ece896edc01_carw_1x1x3271eb.png">
+  <link rel="stylesheet" href="css/atlas.css"><link rel="stylesheet" href="css/type.css"><link rel="stylesheet" href="css/market-case.css">
 </head>
-  <body class="transition-enabled">  <div class='page-background-video page-background-video-with-panel'>
+<body class="sheet" id="top">
+<header class="top"><a class="brand" href="index.html">Yankun Zhao</a><nav aria-label="Main"><a href="work.html#work">Work</a><a href="contact.html">About</a><a href="https://standardresume.co/r/kXLaWRpKR2Rg7jzDZPMSO">Résumé</a></nav></header>
+<main>
+  <section class="case-lead" aria-labelledby="case-title">
+    <div><p class="eyebrow">01 / Zalando &nbsp;·&nbsp; Partner tools</p>
+      <h1 id="case-title">Market <em>Insight</em></h1>
+      <p class="deck">When sales dip, is it my assortment or the whole market?</p>
+      <p class="summary">I designed a tool in zDirect that puts a brand’s performance next to demand across Zalando, so partners can decide what to reorder, move, or stop buying.</p></div>
+    <figure class="cover"><a href="projects/market-insight/hero.png" class="zoom"><img src="projects/market-insight/card.webp" alt="Market Insight dashboard showing search trends, top products, and assortment opportunities"></a><figcaption>01 / The partner’s view in zDirect</figcaption></figure>
+  </section>
+  <dl class="facts">
+    <div><dt>My role</dt><dd>Product designer<br>Framing, prototyping &amp; validation</dd></div>
+    <div><dt>Team</dt><dd>1 designer, 1 PM, 2 applied scientists, 3 engineers</dd></div>
+    <div><dt>Phase</dt><dd>March–September 2026<br>First release (M1) · Pre-beta validation</dd></div>
+  </dl>
+  <div class="reading">
+    <aside><nav aria-label="Case study chapters"><p class="eyebrow">In this study</p><a href="#challenge">01 &nbsp; The question</a><a href="#research">02 &nbsp; Finding the scope</a><a href="#design">03 &nbsp; Design decisions</a><a href="#outcome">04 &nbsp; What we learned</a></nav></aside>
+    <article>
+      <section id="challenge"><p class="eyebrow">01 / The question</p><h2>A sales report can tell you what fell. It can’t tell you why.</h2>
+        <p>Take outerwear. A trader spots a drop in the weekly sales review. If demand is down across Zalando, ordering more stock may be the wrong response. If peers are growing while the brand is falling behind, the same number calls for a closer look at the assortment.</p>
+        <p>Our brief was “market insight.” I narrowed the design question to something a partner could actually use: <strong>what would they do differently after reading the page?</strong></p>
+      </section>
+      <section id="research"><p class="eyebrow">02 / Finding the scope</p><h2>Six concepts helped us choose what not to build.</h2>
+        <p>We brought low-fidelity concepts for diagnostics, competitor analysis, trends, and pricing into partner interviews. Trends and competitor comparisons stood out. That still left a choice: follow social-media signals, or show what shoppers were already doing on Zalando?</p>
+        <figure><a class="zoom" href="projects/market-insight/exploration.png"><img loading="lazy" src="projects/market-insight/exploration.png" alt="Three rounds of concepts moving from broad exploration to a category-level view"></a><figcaption>02 / Early concepts used in partner interviews</figcaption></figure>
+        <div class="decision"><span class="eyebrow">Scope decision</span><p>For the first release, we chose Zalando’s own signals and a specific unit of comparison: the article type. That let us answer a buying question within the release window, without having to reconcile two different sources of demand.</p></div>
+      </section>
+      <section id="design"><p class="eyebrow">03 / Design decisions</p><h2>Two starting points. One diagnosis.</h2>
+        <p>A trader starts with their own numbers and looks outward. A merchandiser starts with the market and looks for an opportunity. We kept both starting points, but designed one place to investigate an article type.</p>
+        <figure class="route"><div class="paths"><div><span class="eyebrow">Trader / investigates a drop</span><b>Own sales ↓</b><span>Open the declining category in the weekly review.</span></div><div><span class="eyebrow">Merchandiser / looks for growth</span><b>Market demand ↑</b><span>Open a fast-growing article type on the market overview.</span></div></div><div class="destination"><span class="eyebrow">Shared destination</span><b>Article-type diagnosis</b><span>Market context → Peer comparison → Product trends</span></div><figcaption>03 / How the two entry points meet</figcaption></figure>
+        <h3>Choose the question before the metric.</h3>
+        <p>I worked with the applied scientists to decide which numbers belonged in the interface. Search volume can show interest; sell-through answers a different question about stock. We used change rates and percentile ranks instead of sensitive absolute volumes, and agreed on a time window, refresh cadence, and visible “data as of” label.</p>
+        <h3>Show the market before the products.</h3>
+        <p>The diagnosis starts with the market, then shows the brand against peers. Only then does it surface growing products and related measures. A trader can use that sequence to decide whether to shift stock from another channel, prioritize a shipment, or reorder.</p>
+        <figure><a class="zoom" href="projects/market-insight/final-design.png"><img loading="lazy" src="projects/market-insight/final-design.png" alt="Sales performance, article-type diagnosis, and the market overview in the final design"></a><figcaption>04 / Final screens · Select the image to inspect the details</figcaption></figure>
+        <details><summary>Explore the supporting design work</summary><ul>
+          <li><a class="zoom" href="projects/market-insight/process.png">Discover, define, develop, deliver</a></li><li><a class="zoom" href="projects/market-insight/trader-flow.png">The trader’s path from a declining category</a></li><li><a class="zoom" href="projects/market-insight/hierarchy.png">The three layers of the diagnosis page</a></li><li><a class="zoom" href="projects/market-insight/entry-points.png">Detailed entry-point map</a></li>
+        </ul></details>
+      </section>
+      <section id="outcome"><p class="eyebrow">04 / What we learned</p><h2>Partners could name their next move.</h2>
+        <p>In early validation, partners could describe what they would do after reading the page. The project also drew interest at September’s Partner Day. Of those two signals, the first told us more: partners could connect what they saw to a decision. It wasn’t yet evidence that they had changed their stock or increased sales.</p>
+        <div class="decision"><span class="eyebrow">What to measure in beta</span><ol><li><strong>Adoption:</strong> do partners try the tool and return weekly?</li><li><strong>Unmet demand:</strong> do they act on the gaps they discover?</li><li><strong>GMV uplift:</strong> does sales value improve after they act?</li></ol></div>
+        <h3>What I’d carry forward</h3><p>A rough prototype surfaced disagreements about the underlying data sooner than a polished dashboard could. I’d bring design, science, commercial, legal, and engineering into that conversation early again. Helping our Shenzhen designers shape the questions, not just the screens, was as important as the final layout.</p>
+      </section>
+      <a class="next" href="za-vision.html"><span class="eyebrow">Next case study / 02</span><strong>ZA Vision →</strong></a>
+    </article>
   </div>
-  <div class="js-responsive-nav">
-    <div class="responsive-nav has-social">
-      <div class="close-responsive-click-area js-close-responsive-nav">
-        <div class="close-responsive-button"></div>
-      </div>
-          <nav class="nav-container">
-                <div class="gallery-title"><a href="work.html" >Work</a></div>
-      <div class="page-title">
-        <a href="contact.html" >ABOUT</a>
-      </div>
-          </nav>
-        <div class="social pf-nav-social" data-context="theme.nav">
-          <ul>
-          </ul>
-        </div>
-    </div>
-  </div>
-    <header class="site-header js-site-header " data-context="theme.nav">
-        <nav class="nav-container">
-                <div class="gallery-title"><a href="work.html" >Work</a></div>
-      <div class="page-title">
-        <a href="contact.html" >ABOUT</a>
-      </div>
-        </nav>
-        <div class="social pf-nav-social" data-context="theme.nav">
-          <ul>
-          </ul>
-        </div>
-        <div class="hamburger-click-area js-hamburger">
-          <div class="hamburger">
-            <i></i>
-            <i></i>
-            <i></i>
-          </div>
-        </div>
-    </header>
-    <div class="header-placeholder"></div>
-  <div class="site-wrap cfix js-site-wrap">
-    <div class="site-container">
-      <div class="site-content e2e-site-content">
-        <main>
-  <div class="page-container">
-    <section class="page standard-modules">
-        <header class="page-header content">
-            <h1 class="title preserve-whitespace e2e-site-logo-text">Market Insight</h1>
-            <p class="description">End-to-end Design, Partner Insights</p>
-        </header>
-      <div class="page-content js-page-content">
-        <div id="project-canvas" class="js-project-modules modules content">
-          <div id="project-modules">
-
-              <div class="project-module module text project-module-text js-project-module e2e-site-project-module-text" style="padding-top: 0px; padding-bottom: 0px; max-width: 888px; float: left; clear: both;">
-  <div class="rich-text js-text-editable module-text"><div class="sub-title"><span style="color:#4b5673;" class="texteditor-inline-color"><span style="font-size:14px;" class="texteditor-inline-fontsize">Overview</span></span></div><div style="line-height:28px;" class="texteditor-inline-lineheight"><span style="font-size:18px;" class="texteditor-inline-fontsize">Turning Zalando’s search and customer data into insight brand partners can act on — early enough to change what they buy.</span></div><div style="line-height:28px;" class="texteditor-inline-lineheight"><span style="font-size:18px;" class="texteditor-inline-fontsize">Market Insight is a B2B product in zDirect. It shows brand partners how market dynamics and customer demand on Zalando are shifting, so they can adjust assortment before the season gets away from them.</span></div></div>
-</div>
-
-              <div class="project-module module tree project-module-tree js-js-project-module e2e-site-project-module-tree">
-  <div class="tree-wrapper valign-top">
-      <div class="tree-child-wrapper" style="flex: 141">
-        <div class="project-module module text project-module-text js-project-module e2e-site-project-module-text" style="padding-top: 12px; padding-bottom: 40px;">
-  <div class="rich-text js-text-editable module-text"><div class="sub-title">MY <span style="color:#4b5673;" class="texteditor-inline-color">Role</span></div><div class="main-text">Product Designer&nbsp; | Team: 1 designer, 1 PM, 2 applied scientists, 3 engineers<br><span style="color:#959ba9;" class="texteditor-inline-color"><span style="font-size:14px;" class="texteditor-inline-fontsize">Problem framing, use-case definition, early prototyping, user validation, detailed design, data quality</span></span></div></div>
-</div>
-      </div>
-      <div class="tree-child-wrapper" style="flex: 59">
-        <div class="project-module module text project-module-text js-project-module e2e-site-project-module-text" style="padding-top: 12px;">
-  <div class="rich-text js-text-editable module-text"><div class="sub-title">Duration</div><div class="main-text">Mar 2026 – Sep 2026<br><span style="color:#959ba9;" class="texteditor-inline-color"><span style="font-size:14px;" class="texteditor-inline-fontsize">M1 phase</span></span></div></div>
-</div>
-      </div>
-  </div>
-</div>
-
-              <div class="project-module module image project-module-image js-js-project-module">
-     <div class="js-lightbox" data-src="projects/market-insight/hero.png">
-           <img
-             class="js-lazy e2e-site-project-module-image"
-             alt="Market insights home, with trending searches and opportunity cards"
-             src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7"
-             data-src="projects/market-insight/hero.png"
-             width="1400"
-             height="0"
-             style="padding-bottom: 89.39%; background: rgba(0, 0, 0, 0.03)"
-           >
-     </div>
-</div>
-
-              <div class="project-module module image project-module-image js-js-project-module">
-     <div class="js-lightbox" data-src="projects/market-insight/process.png">
-           <img
-             class="js-lazy e2e-site-project-module-image"
-             alt="Market Insight design process: discover, define, develop and deliver"
-             src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7"
-             data-src="projects/market-insight/process.png"
-             width="2000"
-             height="0"
-             style="padding-bottom: 59.70%; background: rgba(0, 0, 0, 0.03)"
-           >
-     </div>
-</div>
-
-              <div class="project-module module text project-module-text js-project-module e2e-site-project-module-text">
-  <div class="rich-text js-text-editable module-text"><div class="title"><span class="texteditor-inline-color" style="color:#4b5673;">The challenge</span></div></div>
-</div>
-
-              <div class="project-module module text project-module-text js-project-module e2e-site-project-module-text" style="padding-bottom: 0px; max-width: 888px; float: left; clear: both;">
-  <div class="rich-text js-text-editable module-text"><div class="main-text">Market Insight uses Zalando’s internal search and customer data to help partners understand <span style="color:#333333;" class="texteditor-inline-color"><span style="font-family:var(--sans); font-weight:700;">how market dynamics and customer demand are changing.</span></span></div><div class="main-text">Once those signals become insight they can act on, partners can adjust their assortment earlier, run their business on Zalando more efficiently, and drive stronger results and higher customer satisfaction.</div><div class="main-text">We agreed up front on how we would know it worked:</div></div>
-</div>
-
-              <div class="project-module module tree project-module-tree js-js-project-module e2e-site-project-module-tree">
-  <div class="tree-wrapper valign-top">
-      <div class="tree-child-wrapper" style="flex: 1">
-        <div class="project-module module text project-module-text js-project-module e2e-site-project-module-text" style="padding-top: 12px; padding-bottom: 24px;">
-  <div class="rich-text js-text-editable module-text"><div class="sub-title"><span style="color:#4b5673;" class="texteditor-inline-color">Adoption rate / WAU</span></div><div class="main-text">Do partners adopt the product and keep coming back?</div></div>
-</div>
-      </div>
-      <div class="tree-child-wrapper" style="flex: 1">
-        <div class="project-module module text project-module-text js-project-module e2e-site-project-module-text" style="padding-top: 12px; padding-bottom: 24px;">
-  <div class="rich-text js-text-editable module-text"><div class="sub-title"><span style="color:#4b5673;" class="texteditor-inline-color">Whitespace closure</span></div><div class="main-text">Do they act on what they see and close the unmet demand gaps?</div></div>
-</div>
-      </div>
-      <div class="tree-child-wrapper" style="flex: 1">
-        <div class="project-module module text project-module-text js-project-module e2e-site-project-module-text" style="padding-top: 12px; padding-bottom: 24px;">
-  <div class="rich-text js-text-editable module-text"><div class="sub-title"><span style="color:#4b5673;" class="texteditor-inline-color">GMV uplift</span></div><div class="main-text">Does the business follow once they act?</div></div>
-</div>
-      </div>
-  </div>
-</div>
-
-              <div class="project-module module text project-module-text js-project-module e2e-site-project-module-text">
-  <div class="rich-text js-text-editable module-text"><div class="title"><span class="texteditor-inline-color" style="color:#4b5673;">From fuzzy to focused</span></div></div>
-</div>
-
-              <div class="project-module module text project-module-text js-project-module e2e-site-project-module-text" style="padding-bottom: 8px; max-width: 888px; float: left; clear: both;">
-  <div class="rich-text js-text-editable module-text"><div class="main-text">“Market insight” can mean almost anything. Rather than jump to a solution, we put low-fi concepts in front of partners and narrowed the scope through interviews.</div></div>
-</div>
-
-              <div class="project-module module image project-module-image js-js-project-module">
-     <div class="js-lightbox" data-src="projects/market-insight/exploration.png">
-           <img
-             class="js-lazy e2e-site-project-module-image"
-             alt="Three rounds of exploration: diverge, validate, and converge"
-             src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7"
-             data-src="projects/market-insight/exploration.png"
-             width="1300"
-             height="0"
-             style="padding-bottom: 31.46%; background: rgba(0, 0, 0, 0.03)"
-           >
-     </div>
-</div>
-
-              <div class="project-module module text project-module-text js-project-module e2e-site-project-module-text" style="max-width: 888px; float: left; clear: both;">
-  <div class="rich-text js-text-editable module-text"><div class="main-text"><span style="color:#333333;" class="texteditor-inline-color"><span style="font-family:var(--sans); font-weight:700;">01 · Diverge.</span></span> Six low-fi concepts across diagnostics, competitor, trends and pricing, to see which problems were worth solving.</div><div class="main-text"><span style="color:#333333;" class="texteditor-inline-color"><span style="font-family:var(--sans); font-weight:700;">02 · Validate.</span></span> The direction pointed at trends and competitor analysis. The open question was whether that should come from social media, or from Zalando’s own platform data.</div><div class="main-text"><span style="color:#333333;" class="texteditor-inline-color"><span style="font-family:var(--sans); font-weight:700;">03 · Converge.</span></span> Given the release timeline, we focused on internal Zalando signals and anchored the analysis at level-3 category.</div></div>
-</div>
-
-              <div class="project-module module text project-module-text js-project-module e2e-site-project-module-text" style="padding-bottom: 8px; max-width: 888px; float: left; clear: both;">
-  <div class="rich-text js-text-editable module-text"><div class="main-text"><span style="color:#333333;" class="texteditor-inline-color"><span style="font-family:var(--sans); font-weight:700;">How might we help brand partners see how demand on Zalando is shifting, early enough to change what they buy?</span></span></div></div>
-</div>
-
-              <div class="project-module module text project-module-text js-project-module e2e-site-project-module-text">
-  <div class="rich-text js-text-editable module-text"><div class="title"><span class="texteditor-inline-color" style="color:#4b5673;">One set of data, two ways of using it</span></div></div>
-</div>
-
-              <div class="project-module module text project-module-text js-project-module e2e-site-project-module-text" style="padding-bottom: 0px; max-width: 888px; float: left; clear: both;">
-  <div class="rich-text js-text-editable module-text"><div class="main-text">With the data dimension settled, the same article-type numbers had to serve two very different jobs.</div><div class="main-text">A platform trader starts from their own sales performance to find what is going wrong, then turns to the market for the reason.</div><div class="main-text"><span style="color:#333333;" class="texteditor-inline-color"><span style="font-family:var(--sans); font-weight:700;">Starting point.</span></span> The weekly trading review — which category dropped, which item is selling out too fast.</div><div class="main-text"><span style="color:#333333;" class="texteditor-inline-color"><span style="font-family:var(--sans); font-weight:700;">The question.</span></span> Is this me, or is the whole market down? Only market context answers it.</div><div class="main-text"><span style="color:#333333;" class="texteditor-inline-color"><span style="font-family:var(--sans); font-weight:700;">The action.</span></span> Pull stock from other channels, prioritize shipments, or reorder from the factory.</div></div>
-</div>
-
-              <div class="project-module module image project-module-image js-js-project-module">
-     <div class="js-lightbox" data-src="projects/market-insight/trader-flow.png">
-           <img
-             class="js-lazy e2e-site-project-module-image"
-             alt="A declining outerwear row on the sales page opens an article-type diagnosis"
-             src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7"
-             data-src="projects/market-insight/trader-flow.png"
-             width="840"
-             height="0"
-             style="padding-bottom: 47.62%; background: rgba(0, 0, 0, 0.03)"
-           >
-     </div>
-</div>
-
-              <div class="project-module module text project-module-text js-project-module e2e-site-project-module-text" style="max-width: 888px; float: left; clear: both;">
-  <div class="rich-text js-text-editable module-text"><div class="main-text">A merchandiser comes in the other direction, from the fastest-growing article types on the platform, looking for an opportunity rather than a problem. Both paths land on the same diagnosis page.</div></div>
-</div>
-
-              <div class="project-module module text project-module-text js-project-module e2e-site-project-module-text">
-  <div class="rich-text js-text-editable module-text"><div class="title"><span class="texteditor-inline-color" style="color:#4b5673;">Define the data first</span></div></div>
-</div>
-
-              <div class="project-module module text project-module-text js-project-module e2e-site-project-module-text" style="max-width: 888px; float: left; clear: both;">
-  <div class="rich-text js-text-editable module-text"><div class="main-text">The hardest part wasn’t the interface. It was deciding which numbers to show, with the applied scientists.</div><div class="main-text">Every metric has to answer a concrete question. If it can’t, it doesn’t make it into the UI.</div><div class="main-text"><span style="color:#333333;" class="texteditor-inline-color"><span style="font-family:var(--sans); font-weight:700;">Which data is worth showing.</span></span> Not “what data do we have”, but “what answers are we offering”. Search volume, add-to-cart rate and sell-through each answer something different.</div><div class="main-text"><span style="color:#333333;" class="texteditor-inline-color"><span style="font-family:var(--sans); font-weight:700;">No absolute values.</span></span> Absolute volumes can be sensitive. Change rates and percentile rank hide the scale but still show whether you’re growing or falling.</div><div class="main-text"><span style="color:#333333;" class="texteditor-inline-color"><span style="font-family:var(--sans); font-weight:700;">Consistent definitions.</span></span> One time window, one refresh cadence, and a visible “data as of” label, so our numbers and theirs always match.</div></div>
-</div>
-
-              <div class="project-module module text project-module-text js-project-module e2e-site-project-module-text">
-  <div class="rich-text js-text-editable module-text"><div class="title"><span class="texteditor-inline-color" style="color:#4b5673;">Information hierarchy</span></div></div>
-</div>
-
-              <div class="project-module module text project-module-text js-project-module e2e-site-project-module-text" style="padding-bottom: 8px; max-width: 888px; float: left; clear: both;">
-  <div class="rich-text js-text-editable module-text"><div class="main-text">With the metrics settled, the page follows the order in which users ask their questions. Each layer answers one and hands off to the next.</div><div class="main-text"><span style="color:#333333;" class="texteditor-inline-color"><span style="font-family:var(--sans); font-weight:700;">01 · Market context.</span></span> Is the market up or down — is this even my problem?</div><div class="main-text"><span style="color:#333333;" class="texteditor-inline-color"><span style="font-family:var(--sans); font-weight:700;">02 · Performance vs peers.</span></span> Against similar partners, where exactly is the gap?</div><div class="main-text"><span style="color:#333333;" class="texteditor-inline-color"><span style="font-family:var(--sans); font-weight:700;">03 · Trends and related KPI.</span></span> Which trends and products are growing, and how do I perform within them?</div></div>
-</div>
-
-              <div class="project-module module image project-module-image js-js-project-module">
-     <div class="js-lightbox" data-src="projects/market-insight/hierarchy.png">
-           <img
-             class="js-lazy e2e-site-project-module-image"
-             alt="Diagnosis page layered from market context to peer performance to trends"
-             src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7"
-             data-src="projects/market-insight/hierarchy.png"
-             width="715"
-             height="0"
-             style="padding-bottom: 70.63%; background: rgba(0, 0, 0, 0.03)"
-           >
-     </div>
-</div>
-
-              <div class="project-module module text project-module-text js-project-module e2e-site-project-module-text">
-  <div class="rich-text js-text-editable module-text"><div class="title"><span class="texteditor-inline-color" style="color:#4b5673;">Final design</span></div></div>
-</div>
-
-              <div class="project-module module text project-module-text js-project-module e2e-site-project-module-text" style="padding-bottom: 8px; max-width: 888px; float: left; clear: both;">
-  <div class="rich-text js-text-editable module-text"><div class="main-text">Two entry points, one diagnosis page. Both users ask their questions in the same order, so both land on the same page.</div></div>
-</div>
-
-              <div class="project-module module image project-module-image js-js-project-module">
-     <div class="js-lightbox" data-src="projects/market-insight/entry-points.png">
-           <img
-             class="js-lazy e2e-site-project-module-image"
-             alt="Two entry points, a trader and a merchandiser, landing on one article-type diagnosis page, then acting"
-             src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7"
-             data-src="projects/market-insight/entry-points.png"
-             width="2200"
-             height="0"
-             style="padding-bottom: 48.05%; background: rgba(0, 0, 0, 0.03)"
-           >
-     </div>
-</div>
-
-              <div class="project-module module text project-module-text js-project-module e2e-site-project-module-text" style="padding-bottom: 8px; max-width: 888px; float: left; clear: both;">
-  <div class="rich-text js-text-editable module-text"><div class="main-text">Entry 01 is problem-driven: a declining category in the sales table traders already use. The article-type page then runs market context, peer comparison, and trends — what happened, where I lag, what to do next.</div><div class="main-text">Entry 02 is opportunity-driven: the fastest-growing article types on the platform, for merchandisers hunting whitespace rather than a drop.</div></div>
-</div>
-
-              <div class="project-module module image project-module-image js-js-project-module">
-     <div class="js-lightbox" data-src="projects/market-insight/final-design.png">
-           <img
-             class="js-lazy e2e-site-project-module-image"
-             alt="Sales performance, the article-type diagnosis, and the market insights home"
-             src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7"
-             data-src="projects/market-insight/final-design.png"
-             width="1344"
-             height="0"
-             style="padding-bottom: 33.04%; background: rgba(0, 0, 0, 0.03)"
-           >
-     </div>
-</div>
-
-              <div class="project-module module text project-module-text js-project-module e2e-site-project-module-text">
-  <div class="rich-text js-text-editable module-text"><div class="title"><span class="texteditor-inline-color" style="color:#4b5673;">Outcome</span></div></div>
-</div>
-
-              <div class="project-module module text project-module-text js-project-module e2e-site-project-module-text" style="max-width: 888px; float: left; clear: both;">
-  <div class="rich-text js-text-editable module-text"><div class="main-text">Heading into beta, with strong early validation from partners.</div><div class="main-text">In early validation, partners could say out loud what they would do next after reading the page — something the old reports never achieved.</div><div class="main-text">It was one of the most talked-about projects at this September’s Partner Day.</div></div>
-</div>
-
-              <div class="project-module module text project-module-text js-project-module e2e-site-project-module-text">
-  <div class="rich-text js-text-editable module-text"><div class="title"><span class="texteditor-inline-color" style="color:#4b5673;">What I took from it</span></div></div>
-</div>
-
-              <div class="project-module module tree project-module-tree js-js-project-module e2e-site-project-module-tree">
-  <div class="tree-wrapper valign-top">
-      <div class="tree-child-wrapper" style="flex: 1">
-        <div class="project-module module text project-module-text js-project-module e2e-site-project-module-text" style="padding-top: 12px; padding-bottom: 40px;">
-  <div class="rich-text js-text-editable module-text"><div class="sub-title"><span style="color:#4b5673;" class="texteditor-inline-color">Prototype early, and often</span></div><div class="main-text">A rough prototype surfaces disagreement faster than a precise description.</div></div>
-</div>
-      </div>
-      <div class="tree-child-wrapper" style="flex: 1">
-        <div class="project-module module text project-module-text js-project-module e2e-site-project-module-text" style="padding-top: 12px; padding-bottom: 40px;">
-  <div class="rich-text js-text-editable module-text"><div class="sub-title"><span style="color:#4b5673;" class="texteditor-inline-color">Align every kind of stakeholder</span></div><div class="main-text">Science, commercial, legal, engineering — the earlier they are in the room, the less rework later.</div></div>
-</div>
-      </div>
-      <div class="tree-child-wrapper" style="flex: 1">
-        <div class="project-module module text project-module-text js-project-module e2e-site-project-module-text" style="padding-top: 12px; padding-bottom: 40px;">
-  <div class="rich-text js-text-editable module-text"><div class="sub-title"><span style="color:#4b5673;" class="texteditor-inline-color">Shape the problem</span></div><div class="main-text">I pushed our Shenzhen designers into the definition phase — raising questions, not receiving requirements.</div></div>
-</div>
-      </div>
-  </div>
-</div>
-
-          </div>
-        </div>
-      </div>
-    </section>
-        <section class="back-to-top">
-          <a href="#"><span class="arrow">&uarr;</span><span class="preserve-whitespace">Back to Top</span></a>
-        </section>
-        <a class="back-to-top-fixed js-back-to-top back-to-top-fixed-with-panel" href="#">
-          <svg version="1.1" xmlns="http://www.w3.org/2000/svg" x="0px" y="0px" viewBox="0 0 26 26" xml:space="preserve" class="icon icon-back-to-top">
-          <g>
-            <path d="M13.8,1.3L21.6,9c0.1,0.1,0.1,0.3,0.2,0.4c0.1,0.1,0.1,0.3,0.1,0.4s0,0.3-0.1,0.4c-0.1,0.1-0.1,0.3-0.3,0.4c-0.1,0.1-0.2,0.2-0.4,0.3c-0.2,0.1-0.3,0.1-0.4,0.1c-0.1,0-0.3,0-0.4-0.1c-0.2-0.1-0.3-0.2-0.4-0.3L14.2,5l0,19.1c0,0.2-0.1,0.3-0.1,0.5c0,0.1-0.1,0.3-0.3,0.4c-0.1,0.1-0.2,0.2-0.4,0.3c-0.1,0.1-0.3,0.1-0.5,0.1c-0.1,0-0.3,0-0.4-0.1c-0.1-0.1-0.3-0.1-0.4-0.3c-0.1-0.1-0.2-0.2-0.3-0.4c-0.1-0.1-0.1-0.3-0.1-0.5l0-19.1l-5.7,5.7C6,10.8,5.8,10.9,5.7,11c-0.1,0.1-0.3,0.1-0.4,0.1c-0.2,0-0.3,0-0.4-0.1c-0.1-0.1-0.3-0.2-0.4-0.3c-0.1-0.1-0.1-0.2-0.2-0.4C4.1,10.2,4,10.1,4.1,9.9c0-0.1,0-0.3,0.1-0.4c0-0.1,0.1-0.3,0.3-0.4l7.7-7.8c0.1,0,0.2-0.1,0.2-0.1c0,0,0.1-0.1,0.2-0.1c0.1,0,0.2,0,0.2-0.1c0.1,0,0.1,0,0.2,0c0,0,0.1,0,0.2,0c0.1,0,0.2,0,0.2,0.1c0.1,0,0.1,0.1,0.2,0.1C13.7,1.2,13.8,1.2,13.8,1.3z"/>
-          </g>
-          </svg>
-        </a>
-  </div>
-              <footer class="site-footer">
-                <div class="footer-text">
-                  Made by Yankun in Seattle, WA
-                </div>
-              </footer>
-        </main>
-      </div>
-    </div>
-  </div>
-</body>
-<script type="text/javascript">
-  window.onpageshow = function(e) {
-    if (e.persisted) { window.location.reload(); }
-  };
+</main>
+<footer><a href="work.html#work">All work</a><a href="#top">Back to top ↑</a></footer>
+<dialog aria-label="Expanded case study image"><form method="dialog"><button autofocus>Close ×</button></form><img alt=""></dialog>
+<script>
+  const viewer = document.querySelector('dialog');
+  document.querySelectorAll('a.zoom').forEach(link => link.addEventListener('click', event => {
+    if (!viewer.showModal || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+    event.preventDefault();
+    const image = viewer.querySelector('img');
+    image.alt = link.querySelector('img')?.alt || link.textContent;
+    image.src = link.href;
+    viewer.showModal();
+  }));
+  viewer.addEventListener('click', event => { if (event.target === viewer) viewer.close(); });
 </script>
-  <script type="text/javascript">var __config__ = {"page_id":"p-market-insight","theme":{"name":"marta\/tom"},"pageTransition":true,"linkTransition":true,"disableDownload":false,"localizedValidationMessages":{"required":"This field is required","Email":"This field must be a valid email address"},"lightbox":{"enabled":true,"color":{"opacity":0.94,"hex":"#fff"}},"cookie_banner":{"enabled":false}};</script>
-  <script type="text/javascript" src="site/translationsaf16.js?cb=bd7b5dda7c73f1b40ccdf70261c81116ea48c868"></script>
-  <script type="text/javascript" src="dist/js/mainaf16.js?cb=bd7b5dda7c73f1b40ccdf70261c81116ea48c868"></script>
+</body>
 </html>
