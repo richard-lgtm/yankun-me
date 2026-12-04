@@ -11,6 +11,7 @@ article figure { margin-inline:0 }
 .screen-series { display:grid; grid-template-columns:1fr; gap:2.6rem; margin-block:2.2rem }
 .screen-series figure { margin:0 }
 .screen-series .fabric-detail { max-width:532px; width:100%; justify-self:center }
+figure.phone { max-width:440px; margin-inline:auto }
 .screen-series figcaption strong { color:var(--ink) }
 figcaption { padding:.65rem 0 0; font-size:.8rem; color:#4f5c69 }
 .facts { display:grid; grid-template-columns:repeat(3,1fr); gap:2rem; border-block:1px solid var(--rule); padding:1.25rem 0 }
