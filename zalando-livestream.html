@@ -4,7 +4,7 @@
   <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex">
   <title>Zalando Livestream Platform — Yankun Zhao</title>
-  <meta name="description" content="End-to-end design of Zalando’s live shopping platform: operator tools, the host console, and the audience experience.">
+  <meta name="description" content="How Yankun Zhao led the design of Zalando’s live shopping platform: operator tools, the live console, and the audience player.">
   <meta property="og:title" content="Zalando Livestream Platform — Yankun Zhao"><meta property="og:image" content="projects/zalando-livestream/card.webp">
   <link rel="icon" href="myportfolio/e8cbbe5c-9a5b-4ac0-955f-db9812ebf6fc/8abdf120-76df-4424-9877-5ece896edc01_carw_1x1x3271eb.png">
   <link rel="stylesheet" href="css/atlas.css"><link rel="stylesheet" href="css/type.css"><link rel="stylesheet" href="css/market-case.css">
@@ -16,32 +16,27 @@
 <main>
   <section class="case-lead" aria-labelledby="case-title">
     <header class="case-heading sheet"><p class="eyebrow">Case study 03 / Zalando Livestream Platform &nbsp;·&nbsp; Zalando</p>
-      <h1 id="case-title">One live show. Three jobs.</h1></header>
+      <h1 id="case-title">How do you run one live show for three different jobs?</h1></header>
     <div class="phone-pair sheet" aria-label="Two moments from the audience player">
-      <figure><a class="zoom" href="projects/zalando-livestream/player-explore.gif"><img src="projects/zalando-livestream/player-explore.gif" width="400" height="801" alt="Animated recording of the livestream player opening Explore, with a list of other shows"></a><figcaption>From the live player, Explore opens a list of other shows.</figcaption></figure>
-      <figure><a class="zoom" href="projects/zalando-livestream/player-size.gif"><img src="projects/zalando-livestream/player-size.gif" width="400" height="801" alt="Animated recording of the livestream player opening a size picker over the show"></a><figcaption>The size sheet opens over the show, and the stream stays visible.</figcaption></figure>
+      <figure><a class="zoom" href="projects/zalando-livestream/player-explore.gif"><img src="projects/zalando-livestream/player-explore.gif" width="400" height="801" alt="Animated recording of the livestream player opening Explore, with a list of other shows"></a><figcaption>Explore / More shows open from inside the live player.</figcaption></figure>
+      <figure><a class="zoom" href="projects/zalando-livestream/player-size.gif"><img src="projects/zalando-livestream/player-size.gif" width="400" height="801" alt="Animated recording of the livestream player opening a size picker over the show"></a><figcaption>Size sheet / The picker opens over the show, and the stream stays visible.</figcaption></figure>
     </div>
-    <figure class="cover sheet">
-      <a class="zoom" href="projects/zalando-livestream/overview.webp"><img src="projects/zalando-livestream/overview.webp" width="1600" height="900" alt="Three surfaces of Zalando Livestream Platform: a show list for content operators, a live console for hosts and moderators, and a full-screen player for the audience"></a>
-      <figcaption>Zalando Livestream Platform / The content operator’s show list, the live console, and the audience player.</figcaption>
-    </figure>
-    <p class="summary sheet">End-to-end design of Zalando’s live shopping platform: operator tools, the host console, and the audience experience.</p>
+    <p class="summary sheet">A host holds up a lipstick. A moderator clears the chat, a voucher drops, and a viewer taps the product card without leaving the stream. I led the design of Zalando’s live shopping platform for all of it: the tools operators use to set up a show, the console the host runs it from, and the player customers watch and shop in.</p>
   </section>
   <dl class="facts sheet">
-    <div><dt>My role</dt><dd>Product designer. End-to-end design across operator tools, the live console, and the audience experience.</dd></div>
-    <div><dt>Who it’s for</dt><dd>Operations setting up shows, hosts and moderators running them, and customers watching and shopping.</dd></div>
-    <div><dt>Review</dt><dd>Design review, September 2025</dd></div>
+    <div><dt>My role</dt><dd>Lead designer<br>Operator tools, the live console, the audience experience, and the roadmap</dd></div>
+    <div><dt>Team</dt><dd>1 designer, 2 product managers, 8 engineers</dd></div>
+    <div><dt>Phase</dt><dd>November 2025–May 2026<br>First release and H2 roadmap</dd></div>
   </dl>
   <div class="reading sheet">
-    <aside><nav aria-label="Case study chapters"><p class="eyebrow">In this study</p><a href="#brief">01 &nbsp; The brief</a><a href="#design">02 &nbsp; What I designed</a><a href="#journey">03 &nbsp; Customer journey</a><a href="#ahead">04 &nbsp; Looking ahead</a></nav></aside>
+    <aside><nav aria-label="Case study chapters"><p class="eyebrow">In this study</p><a href="#brief">01 &nbsp; The brief</a><a href="#setup">02 &nbsp; Setting up a show</a><a href="#live">03 &nbsp; Running it live</a><a href="#audience">04 &nbsp; Watching and shopping</a><a href="#next">05 &nbsp; What comes next</a></nav></aside>
     <article>
-      <section id="brief"><p class="eyebrow">01 / The brief</p><h2>Zalando was building its own livestream shopping platform.</h2>
-        <p>I designed it across three groups. The operations team sets up shows. Hosts and moderators run them live. Customers watch, and they shop while the show is still on.</p>
-        <p>Those jobs happen at the same time, on the same show. The design had to keep a product highlight, a chat message, and a voucher from colliding.</p>
+      <section id="brief"><p class="eyebrow">01 / The brief</p><h2>Three groups, one show, all at the same time.</h2>
+        <p>Zalando was building its own livestream shopping platform. The operations team sets up each show. Hosts and moderators run it live. Customers watch, chat, and shop while it is still on.</p>
+        <p>Those jobs overlap on the same show, so a product highlight, a chat message, and a voucher can’t collide. For the first release I designed all three surfaces, mapped the customer journey from the first notification to the replay, and planned what would come in the second half of the year.</p>
       </section>
-      <section id="design"><p class="eyebrow">02 / What I designed</p><h2>The same show, seen from three seats.</h2>
-        <h3>Content operator view</h3>
-        <p>A back-office tool for planning and managing shows. Operators filter a show list by live status, then configure the show: details, copy and assets, the product carousel, and stickers. The aim was to make running a show more efficient for the operations team.</p>
+      <section id="setup"><p class="eyebrow">02 / Setting up a show</p><h2>A back office for planning and preparing shows.</h2>
+        <p>Operators filter a show list by live status, then configure each show: its details, copy and assets, the product carousel, and stickers. The goal was to make running a show more efficient for the operations team.</p>
         <div class="screen-series" aria-label="Content operator screens">
           <figure><a class="zoom" href="projects/zalando-livestream/show-list.webp"><img loading="lazy" src="projects/zalando-livestream/show-list.webp" width="808" height="575" alt="Show list filtered by status, with rows for upcoming, live, and ended shows"></a><figcaption><strong>Show list.</strong> See what is live, what is next, and what has ended.</figcaption></figure>
           <figure><a class="zoom" href="projects/zalando-livestream/show-details.webp"><img loading="lazy" src="projects/zalando-livestream/show-details.webp" width="808" height="948" alt="Show configuration form with schedule, language, and visibility settings"></a><figcaption><strong>Show details.</strong> Set the schedule and who the show is for.</figcaption></figure>
@@ -49,32 +44,31 @@
           <figure><a class="zoom" href="projects/zalando-livestream/carousel.webp"><img loading="lazy" src="projects/zalando-livestream/carousel.webp" width="851" height="652" alt="Product carousel table listing SKUs that can be featured during the show"></a><figcaption><strong>Carousel.</strong> Choose the SKUs that can be featured on air.</figcaption></figure>
           <figure><a class="zoom" href="projects/zalando-livestream/sticker.webp"><img loading="lazy" src="projects/zalando-livestream/sticker.webp" width="808" height="876" alt="Sticker setup with voucher details and a preview of how the sticker appears"></a><figcaption><strong>Stickers.</strong> Prepare a voucher or note before the host publishes it.</figcaption></figure>
         </div>
-        <h3>Broadcast operator, host, and moderator</h3>
-        <p>The live control room is one interface. Chat moderation, stickers and vouchers, the product carousel, and video and audio controls sit around the stream. Permissions decide what each role can see and do.</p>
-        <figure><a class="zoom" href="projects/zalando-livestream/console.webp"><img loading="lazy" src="projects/zalando-livestream/console.webp" width="1600" height="1086" alt="Annotated livestream console with chat moderation, sticker publishing, a product carousel, and video and audio controls around the live video"></a><figcaption>Livestreaming console / Chat, stickers, the carousel, and video and audio controls around the stream.</figcaption></figure>
-        <h3>Audience view</h3>
-        <p>An immersive full-screen player. Viewers can chat, browse the products featured in the show, and buy without leaving the stream.</p>
+      </section>
+      <section id="live"><p class="eyebrow">03 / Running it live</p><h2>One console for everyone in the control room.</h2>
+        <p>Broadcast operators, hosts, and moderators share a single interface. Chat moderation, stickers and vouchers, the product carousel, and video and audio controls sit around the stream. Permissions decide what each role can see and do, so the team works from the same view of the show.</p>
+        <figure><a class="zoom" href="projects/zalando-livestream/console.webp"><img loading="lazy" src="projects/zalando-livestream/console.webp" width="2400" height="1213" alt="Annotated livestream console with chat moderation, sticker publishing, a product carousel, and video and audio controls around the live video"></a><figcaption>Livestreaming console / Chat, stickers, the carousel, and video and audio controls around the stream.</figcaption></figure>
+      </section>
+      <section id="audience"><p class="eyebrow">04 / Watching and shopping</p><h2>From the notification to the replay.</h2>
+        <p>The audience gets a full-screen player. Viewers chat, browse the products featured in the show, and buy without leaving the stream.</p>
         <figure class="phone"><a class="zoom" href="projects/zalando-livestream/player.webp"><img loading="lazy" src="projects/zalando-livestream/player.webp" width="401" height="804" alt="Full-screen livestream player with live chat, a featured Clinique product card, and a chat field"></a><figcaption>Audience player / Chat and the featured product stay on the video.</figcaption></figure>
+        <p>For the first release I mapped the whole path. People arrive from a push notification, a gender home, a themed home, or the livestream home. They open the featured product list, and the stream keeps playing in picture-in-picture on the product page. During the show they chat and unlock surprise-drop vouchers. Afterward they can watch the recording. The home feed, product pages, and Boards were marked as the next entry points.</p>
+        <figure><a class="zoom" href="projects/zalando-livestream/journey.webp"><img loading="lazy" src="projects/zalando-livestream/journey.webp" width="2400" height="920" alt="Customer journey for the first release: the live player, featured products, picture-in-picture shopping, chat, a surprise voucher, and the recorded replay"></a><figcaption>Customer journey / Start watching, explore products, take part in the show, and replay it later.</figcaption></figure>
       </section>
-      <section id="journey"><p class="eyebrow">03 / Customer journey</p><h2>From the notification to the replay.</h2>
-        <p>For the first release I mapped the whole path. People enter from a push notification, a gender home, a themed home, or a livestream home. They watch in the live player, open the featured product list, and keep the stream playing in picture-in-picture on the product page. During the show they chat and unlock surprise-drop vouchers. Afterward they can play the recording.</p>
-        <p>The next entry points were already on the map: the home feed, the product page, and Boards.</p>
-        <figure><a class="zoom" href="projects/zalando-livestream/journey.webp"><img loading="lazy" src="projects/zalando-livestream/journey.webp" width="1600" height="900" alt="Customer journey for the first release: entry points, the live player, featured products, picture-in-picture shopping, chat, a surprise voucher, and the recorded replay"></a><figcaption>First release / Existing entry points, the live show, and the replay. Future entry points are marked separately.</figcaption></figure>
-      </section>
-      <section id="ahead"><p class="eyebrow">04 / Looking ahead</p><h2>Find the show, stay in it, and use it again.</h2>
+      <section id="next"><p class="eyebrow">05 / What comes next</p><h2>Find the show, stay in it, and use it again.</h2>
+        <p>The roadmap for the second half of the year covered four areas.</p>
         <h3>Discoverability and retention</h3>
-        <p>Livestream cards in the home feed. A panel inside the stream for finding more shows and creators. Following a creator, so a go-live notification can find you later.</p>
-        <figure><a class="zoom" href="projects/zalando-livestream/discover.webp"><img loading="lazy" src="projects/zalando-livestream/discover.webp" width="1800" height="1100" alt="Roadmap screens for a home-feed livestream card, an in-stream panel of shows and creators, a follow action, a go-live notification, and a creator profile"></a><figcaption>Discoverability / From a card in the feed, to more shows in the player, to a follow and a go-live notification.</figcaption></figure>
+        <p>Livestream cards in the home feed, a panel inside the stream for finding more shows and creators, and following a creator so a go-live notification can bring viewers back.</p>
+        <figure><a class="zoom" href="projects/zalando-livestream/discover.webp"><img loading="lazy" src="projects/zalando-livestream/discover.webp" width="2400" height="1619" alt="Roadmap screens for a home-feed livestream card, an in-stream panel of shows and creators, a follow action, a go-live notification, and a creator profile"></a><figcaption>Discoverability / From a card in the feed, to more shows in the player, to a follow and a go-live notification.</figcaption></figure>
         <h3>Shoppability</h3>
-        <p>Add to bag inside the stream, with size and colour selection, so viewers never leave the show.</p>
-        <figure><a class="zoom" href="projects/zalando-livestream/shop.webp"><img loading="lazy" src="projects/zalando-livestream/shop.webp" width="1800" height="1262" alt="In-stream shopping flow: a product card on the video, a size and colour panel, and a confirmation that the item was added to the bag"></a><figcaption>In-stream add to bag / Choose size and colour, then stay on the video.</figcaption></figure>
+        <p>Add to bag inside the stream, with size and colour selection, so viewers never have to leave the show.</p>
+        <figure><a class="zoom" href="projects/zalando-livestream/shop.webp"><img loading="lazy" src="projects/zalando-livestream/shop.webp" width="1585" height="890" alt="In-stream shopping flow: a product card on the video, a size and colour panel, and a confirmation that the item was added to the bag"></a><figcaption>In-stream add to bag / Choose size and colour, then stay on the video.</figcaption></figure>
         <h3>Content reuse</h3>
-        <p>Short clips from streams, shown on Boards, home-feed cards, and product pages, to help people decide what to buy.</p>
-        <figure><a class="zoom" href="projects/zalando-livestream/reuse.webp"><img loading="lazy" src="projects/zalando-livestream/reuse.webp" width="1800" height="781" alt="Livestream clips reused on a home feed card, a product page, and Boards"></a><figcaption>Snippets / A moment from the show, reused where people are already deciding.</figcaption></figure>
+        <p>Short clips from past streams on Boards, home-feed cards, and product pages, where people are already deciding what to buy.</p>
+        <figure><a class="zoom" href="projects/zalando-livestream/reuse.webp"><img loading="lazy" src="projects/zalando-livestream/reuse.webp" width="2400" height="830" alt="Livestream clips reused on a home feed card, a product page, and Boards"></a><figcaption>Snippets / A moment from the show, reused on the feed, product pages, and Boards.</figcaption></figure>
         <h3>Growth</h3>
-        <p>Paid social ads that send viewers into the app, or to mobile web if they don’t have it.</p>
-        <figure><a class="zoom" href="projects/zalando-livestream/ads.webp"><img loading="lazy" src="projects/zalando-livestream/ads.webp" width="1600" height="930" alt="Paid social ad leading to a mobile-web player, the app player, or a share sheet"></a><figcaption>Paid social / Into the app when it is installed, and into mobile web when it isn’t.</figcaption></figure>
-        <div class="decision"><span class="eyebrow">What I’d add when the numbers are in</span><p>Launch date, viewership, conversion, add-to-bag rate, time saved for operators, and what stakeholders said after the first shows. The design connected setup, the live console, and the shopper’s path. Those measures would show whether that connection held.</p></div>
+        <p>Paid social ads that send viewers into the app, or to mobile web if they don’t have it installed.</p>
+        <figure><a class="zoom" href="projects/zalando-livestream/ads.webp"><img loading="lazy" src="projects/zalando-livestream/ads.webp" width="2340" height="1020" alt="Paid social ad leading to a mobile-web player, the app player, or a share sheet"></a><figcaption>Paid social / Into the app when it is installed, and into mobile web when it isn’t.</figcaption></figure>
       </section>
       <a class="next" href="plugin-registry.html"><span class="eyebrow">Next case study / 04</span><strong>Plugin Registry →</strong></a>
     </article>
