@@ -13,7 +13,7 @@
   <link rel="stylesheet" href="css/atlas.css?v=20261205">
   <title>Yankun Zhao — Product designer</title>
   <link rel="stylesheet" href="css/type.css">
-  <link rel="stylesheet" href="css/site-header.css">
+  <link rel="stylesheet" href="css/site-header.css"><link rel="stylesheet" href="css/home-stack.css?v=20261205"><link rel="stylesheet" href="css/home-line.css?v=20261205">
 </head>
 <body class="sheet" id="top">
   <header class="portfolio-header"><a class="brand" href="index.html">Yankun Zhao</a><nav aria-label="Main"><a href="index.html#work" aria-current="location">Work</a><a href="about.html">About</a></nav></header>
@@ -21,10 +21,120 @@
     <section class="intro home-intro" aria-labelledby="headline">
       <div>
         <p class="eyebrow">— Product designer</p>
-        <h1 id="headline">I craft useful, usable, and enjoyable experiences <em>for humans in their context.</em></h1>
+        <h1 id="headline"><span class="trait" data-state="system">A systems thinker</span> who <span class="trait" data-state="detail">sweats the details</span>, and always asks <em class="trait" data-state="next">“what happens next?”</em></h1>
         <p class="bio">Currently designing AI + commerce experiences at Zalando.</p>
       </div>
-      <img class="map" src="projects/practice-map.svg" width="390" height="270" alt="My design stack: AI + commerce, developer tools, and coding / prototyping.">
+      <svg class="map line-art hero-art is-playing" data-hero="line" hidden data-cap-system="HOW IT FITS TOGETHER" data-cap-detail="IN THE DETAILS" data-cap-next="WHAT HAPPENS NEXT" viewBox="0 0 390 274" width="390" height="274" role="img" aria-labelledby="line-title line-desc">
+        <title id="line-title">How I work</title>
+        <desc id="line-desc">A single line starts as a tangle, then straightens into a tidy diagram of connected steps that ends in an open question mark.</desc>
+        <defs>
+          <pattern id="ldots" width="12" height="12" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".7" fill="#bcbcaf"/></pattern>
+          <pattern id="lgrid" width="5" height="5" patternUnits="userSpaceOnUse"><path d="M5 0H0v5" fill="none" stroke="#c9a597" stroke-width=".35"/></pattern>
+          <clipPath id="lens-clip"><circle cx="322" cy="214" r="34"/></clipPath>
+        </defs>
+        <rect class="dots" x="12" y="6" width="366" height="240" fill="url(#ldots)" opacity=".55"/>
+        <g class="float">
+          <g fill="none" stroke="#23242f" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+            <path class="tangle draw" pathLength="1" d="M28 150C34 86 112 70 104 126S38 196 58 140S136 64 124 118S66 176 80 132S122 102 112 146S56 150 74 112S118 96 140 120"/>
+            <path class="flow draw" pathLength="1" d="M140 120H200V70H260V120H350"/>
+            <path class="branch draw" pathLength="1" d="M200 120V170H260V120"/>
+          </g>
+          <g class="futures" fill="none" stroke="#485775" stroke-width="1.2" stroke-dasharray="3 3"><path d="M363 120h17M361 112q8-14 19-20M361 128q8 14 19 20"/></g>
+          <g class="nodes" stroke="#23242f" stroke-width="1.3">
+            <g class="node n1"><rect x="157" y="111" width="26" height="18" rx="4" fill="#f7f4ed"/><rect x="163" y="118" width="14" height="4" rx="2" fill="#23242f" stroke="none" opacity=".55"/></g>
+            <g class="node n2"><rect x="217" y="61" width="26" height="18" rx="4" fill="#f7f4ed"/><rect x="223" y="68" width="14" height="4" rx="2" fill="#23242f" stroke="none" opacity=".55"/></g>
+            <g class="node n3"><rect x="217" y="161" width="26" height="18" rx="4" fill="#f7f4ed"/><rect x="223" y="168" width="14" height="4" rx="2" fill="#23242f" stroke="none" opacity=".55"/></g>
+            <g class="node n4"><rect x="287" y="111" width="26" height="18" rx="4" fill="#f7f4ed"/><rect x="293" y="118" width="14" height="4" rx="2" fill="#23242f" stroke="none" opacity=".55"/></g>
+            <g class="node n5"><rect class="ask" x="337" y="109" width="26" height="22" rx="11" fill="#f7f4ed" stroke="#485775" stroke-dasharray="3 2.5"/><text class="q" x="350" y="125" text-anchor="middle">?</text></g>
+          </g>
+          <!-- Magnifier on one step -->
+          <g class="lens">
+            <path d="M306 130l8 50" fill="none" stroke="#b5654a" stroke-width=".9" stroke-dasharray="2 2"/>
+            <circle cx="322" cy="214" r="34" fill="#fdfcf8"/>
+            <g clip-path="url(#lens-clip)">
+              <rect x="286" y="178" width="72" height="72" fill="url(#lgrid)"/>
+              <rect x="294" y="194" width="56" height="40" rx="8" fill="#fdfcf8" stroke="#23242f" stroke-width="1.4"/>
+              <rect x="307" y="210" width="30" height="8" rx="4" fill="#23242f" opacity=".55"/>
+              <g stroke="#b5654a" stroke-width=".8" fill="none"><path d="M294 214h13M294 211v6M307 211v6M322 194v16M319 194h6M319 210h6"/></g>
+              <g fill="#b5654a" class="dim"><text x="296" y="208">13</text><text x="326" y="205">16</text></g>
+            </g>
+            <circle cx="322" cy="214" r="34" fill="none" stroke="#23242f" stroke-width="1.4"/>
+          </g>
+        </g>
+        <text class="caption" x="24" y="264">HOW I WORK</text>
+      </svg>
+      <svg class="map stack hero-art is-playing" data-hero="fragments" data-cap-system="HOW IT FITS TOGETHER" data-cap-detail="IN THE DETAILS" data-cap-next="WHAT HAPPENS NEXT" viewBox="0 0 390 274" width="390" height="274" role="img" aria-labelledby="stack-title stack-desc">
+        <title id="stack-title">How I work</title>
+        <desc id="stack-desc">Scattered pieces of interface from my projects, a trend chart, a product card, an assistant chat, and a live shopping screen, snap into a tidy grid, with one empty slot left for what comes next.</desc>
+        <defs>
+          <pattern id="dots" width="12" height="12" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".7" fill="#bcbcaf"/></pattern>
+          <pattern id="grid8" width="8" height="8" patternUnits="userSpaceOnUse"><path d="M8 0H0v8" fill="none" stroke="#c9a597" stroke-width=".4"/></pattern>
+        </defs>
+        <rect class="dots" x="12" y="6" width="366" height="240" fill="url(#dots)" opacity=".55"/>
+        <rect class="grid8" x="16" y="8" width="358" height="236" fill="url(#grid8)"/>
+        <g class="float">
+          <g class="connectors" fill="none" stroke="#485775" stroke-width="1" stroke-dasharray="3 3">
+            <path d="M248 68h12 M77 120v12 M130 184h12 M248 184h12 M195 120v12 M313 120v12"/>
+            <g fill="#485775" stroke="none"><circle cx="248" cy="68" r="2.2"/><circle cx="260" cy="68" r="2.2"/><circle cx="77" cy="120" r="2.2"/><circle cx="77" cy="132" r="2.2"/><circle cx="130" cy="184" r="2.2"/><circle cx="142" cy="184" r="2.2"/><circle cx="248" cy="184" r="2.2"/><circle cx="260" cy="184" r="2.2"/><circle cx="195" cy="120" r="2.2"/><circle cx="195" cy="132" r="2.2"/><circle cx="313" cy="120" r="2.2"/><circle cx="313" cy="132" r="2.2"/></g>
+          </g>
+
+          <!-- Trend chart (Market Insight) -->
+          <g class="tile t-chart" style="--x:-18px;--y:22px;--r:-7deg;--d:.15s"><g class="scatter">
+            <rect x="24" y="16" width="224" height="104" rx="6" fill="#fdfcf8" stroke="#cecac1"/>
+            <rect x="36" y="28" width="58" height="6" rx="3" fill="#c9c8bd"/><rect x="36" y="39" width="34" height="4" rx="2" fill="#e1dfd5"/>
+            <circle cx="206" cy="31" r="3" fill="#536181"/><rect x="212" y="29" width="24" height="4" rx="2" fill="#d0d5e5"/>
+            <path d="M38 104h198" stroke="#e1dfd5"/>
+            <path d="M40 98l22-6 20 3 22-14 20 4 22-16 20 2 22-18 22-6v57H40z" fill="#e2e4f0"/>
+            <path d="M40 98l22-6 20 3 22-14 20 4 22-16 20 2 22-18 22-6" fill="none" stroke="#536181" stroke-width="1.6" stroke-linejoin="round"/>
+            <circle cx="190" cy="53" r="3.2" fill="#fdfcf8" stroke="#536181" stroke-width="1.6"/>
+          </g></g>
+
+          <!-- Product card (shopping) -->
+          <g class="tile t-product" style="--x:26px;--y:-14px;--r:9deg;--d:.35s"><g class="scatter"><g class="nudge">
+            <rect x="260" y="16" width="106" height="104" rx="6" fill="#fdfcf8" stroke="#cecac1"/>
+            <rect x="270" y="26" width="86" height="54" rx="3" fill="#e6d9d6"/>
+            <path d="M303 38l-9 5 3 7 4-2v18h18V48l4 2 3-7-9-5q-7 5-14 0z" fill="#b89c97"/>
+            <path d="M347 31.5c-1.6-1.6-4 0-2.6 1.8l2.6 2.6 2.6-2.6c1.4-1.8-1-3.4-2.6-1.8z" fill="#fdfcf8"/>
+            <rect x="270" y="86" width="62" height="5" rx="2.5" fill="#c9c8bd"/><rect x="270" y="97" width="30" height="5" rx="2.5" fill="#23242f" opacity=".75"/>
+          </g></g></g>
+
+          <!-- Assistant chat (ZA Vision) -->
+          <g class="tile t-chat" style="--x:-30px;--y:-10px;--r:6deg;--d:.55s"><g class="scatter">
+            <rect x="24" y="132" width="106" height="104" rx="6" fill="#fdfcf8" stroke="#cecac1"/>
+            <path d="M116 140q-.4 5-5 5.6 4.6.6 5 5.6.4-5 5-5.6-4.6-.6-5-5.6z" fill="#536181"/>
+            <rect x="34" y="150" width="62" height="18" rx="9" fill="#dedfd5"/><rect x="42" y="157" width="40" height="4" rx="2" fill="#a9a999"/>
+            <rect x="58" y="174" width="62" height="18" rx="9" fill="#536181"/><rect x="66" y="181" width="44" height="4" rx="2" fill="#d0d5e5"/>
+            <rect x="34" y="198" width="70" height="28" rx="9" fill="#dedfd5"/><rect x="40" y="203" width="18" height="18" rx="3" fill="#e6d9d6"/><rect x="61" y="203" width="18" height="18" rx="3" fill="#d2dfd4"/><rect x="82" y="203" width="18" height="18" rx="3" fill="#e2e4f0"/>
+          </g></g>
+
+          <!-- Live shopping (Livestream) -->
+          <g class="tile t-live" style="--x:12px;--y:26px;--r:-10deg;--d:.75s"><g class="scatter">
+            <rect x="142" y="132" width="106" height="104" rx="6" fill="#fdfcf8" stroke="#cecac1"/>
+            <rect x="150" y="140" width="90" height="88" rx="4" fill="#d2dfd4"/>
+            <circle cx="195" cy="170" r="10" fill="#a9bfb0"/><path d="M175 204q2-20 20-20t20 20z" fill="#a9bfb0"/>
+            <rect x="156" y="146" width="27" height="11" rx="5.5" fill="#b5654a"/><text x="169.5" y="154" text-anchor="middle" class="live">LIVE</text>
+            <rect x="156" y="204" width="78" height="18" rx="4" fill="#fdfcf8"/><rect x="159" y="207" width="12" height="12" rx="2" fill="#e6d9d6"/><rect x="175" y="209" width="34" height="3.5" rx="1.75" fill="#c9c8bd"/><rect x="175" y="215" width="20" height="3.5" rx="1.75" fill="#23242f" opacity=".7"/>
+          </g></g>
+
+          <!-- The empty slot -->
+          <g class="tile t-next"><g class="scatter">
+            <rect class="slot" x="260" y="132" width="106" height="104" rx="6" fill="#f7f4ed" stroke="#485775" stroke-dasharray="4 3"/>
+            <g class="sketch" fill="#d0d5e5"><rect x="272" y="146" width="82" height="34" rx="3"/><rect x="272" y="188" width="52" height="5" rx="2.5"/><rect x="272" y="199" width="32" height="5" rx="2.5"/></g>
+            <path class="plus" d="M313 176v16M305 184h16" stroke="#485775" stroke-width="1.6" stroke-linecap="round"/>
+          </g></g>
+
+          <!-- Redlines around the product card -->
+          <g class="redlines" stroke="#b5654a" stroke-width=".8" fill="none">
+            <path d="M270 21v104" stroke-dasharray="2 2"/>
+            <path d="M260 60h10M260 57v6M270 57v6"/>
+            <path d="M360 80v6M357 80h6M357 86h6"/>
+            <path d="M270 112h86M270 109v6M356 109v6"/>
+            <g fill="#b5654a" stroke="none" class="dim"><text x="259" y="54">10</text><text x="363" y="86">6</text><text x="306" y="110" text-anchor="middle">86</text></g>
+          </g>
+          <g transform="translate(368 64)"><path class="cursor" d="M0 0v14l3.6-3.3 2.5 5.6 2.4-1-2.5-5.5h5z" fill="#23242f" stroke="#fff" stroke-width="1"/></g>
+        </g>
+        <text class="caption" x="24" y="264">HOW I WORK</text>
+      </svg>
     </section>
     <dl class="career" aria-label="Experience">
       <div><dt>Now</dt><dd><strong>Zalando</strong><span>AI shopping assistant &amp; partner insights</span></dd></div>
@@ -64,5 +174,6 @@
     </section>
   </main>
   <footer><span>Made by Yankun in Shenzhen, China</span><a href="#top">Back to top ↑</a></footer>
+<script src="js/home-stack.js?v=20261205"></script>
 </body>
 </html>

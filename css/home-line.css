@@ -1,0 +1,65 @@
+/* Homepage illustration, "one line" version: a tangle straightens into a tidy diagram that
+   ends in a question. Headline phrases switch states. Base styles are the resting state. */
+.hero-art[hidden] { display: none }
+.line-art { overflow: visible }
+.line-art .caption { font-family: ui-monospace, monospace; font-size: 10px; letter-spacing: 1.4px; fill: #576459 }
+.line-art .q { font: italic 15px/1 Georgia, serif; fill: #485775 }
+.line-art .dim { font: 8px/1 ui-monospace, monospace }
+.line-art .node, .line-art .lens { transform-box: fill-box; transform-origin: center }
+.line-art .draw { stroke-dasharray: 1; stroke-dashoffset: 0 }
+
+.line-art .draw, .line-art .node, .line-art .node rect, .line-art .q, .line-art .lens,
+.line-art .futures, .line-art .caption {
+  transition: opacity .35s ease, transform .45s cubic-bezier(.2,.7,.2,1), fill .3s, stroke .3s, stroke-dasharray .3s;
+}
+.line-art .lens, .line-art .futures { opacity: 0 }
+.line-art .lens { transform: scale(.85) }
+.line-art .futures { transform: translateX(-6px) }
+
+/* ---------- Intro ---------- */
+@keyframes line-dots { from { opacity: 0 } }
+@keyframes line-draw { from { stroke-dashoffset: 1 } }
+@keyframes line-pop { 0% { opacity: 0; transform: scale(.5) } 70% { transform: scale(1.08) } 100% { opacity: 1; transform: none } }
+@keyframes line-breathe { 50% { opacity: .4 } }
+@keyframes line-float { 50% { transform: translateY(-3px) } }
+
+.line-art.is-playing .dots { animation: line-dots .5s ease both }
+.line-art.is-playing .tangle { animation: line-draw 1.6s cubic-bezier(.45,.05,.55,.95) .1s both }
+.line-art.is-playing .flow { animation: line-draw .65s cubic-bezier(.3,0,.4,1) 1.7s both }
+.line-art.is-playing .branch { animation: line-draw .45s ease-out 2.0s both }
+.line-art.is-playing .node { animation: line-pop .45s cubic-bezier(.2,.8,.25,1) both }
+.line-art.is-playing .n1 { animation-delay: 1.72s }
+.line-art.is-playing .n2 { animation-delay: 1.95s }
+.line-art.is-playing .n3 { animation-delay: 2.2s }
+.line-art.is-playing .n4 { animation-delay: 2.2s }
+.line-art.is-playing .n5 { animation-delay: 2.45s }
+.line-art .q { animation: line-breathe 2.8s ease-in-out 3.3s infinite }
+.line-art .float { animation: line-float 7s ease-in-out 3.6s infinite }
+
+/* ---------- States linked to the headline ---------- */
+.line-art[data-state] .draw, .line-art[data-state] .node { opacity: .28 }
+
+/* systems thinker: the tangle fades, the steps take colour and the structure stands out */
+.line-art[data-state="system"] .flow, .line-art[data-state="system"] .branch,
+.line-art[data-state="system"] .node { opacity: 1 }
+.line-art[data-state="system"] .tangle { opacity: .15 }
+.line-art[data-state="system"] .flow, .line-art[data-state="system"] .branch { stroke: #485775 }
+.line-art[data-state="system"] .node:not(.n5) { transform: scale(1.12) }
+.line-art[data-state="system"] .n1 rect:first-child { fill: #d2dfd4 }
+.line-art[data-state="system"] .n2 rect:first-child { fill: #e2e4f0 }
+.line-art[data-state="system"] .n3 rect:first-child { fill: #e6d9d6 }
+.line-art[data-state="system"] .n4 rect:first-child { fill: #dedfd5 }
+
+/* sweats the details: a magnifier over one step, on a grid, with redlines */
+.line-art[data-state="detail"] .n4 { opacity: 1 }
+.line-art[data-state="detail"] .lens { opacity: 1; transform: none }
+
+/* what happens next: the question firms up and possible paths branch out */
+.line-art[data-state="next"] .n5, .line-art[data-state="next"] .futures { opacity: 1 }
+.line-art[data-state="next"] .futures { transform: none }
+.line-art[data-state="next"] .ask { fill: #485775; stroke-dasharray: none }
+.line-art[data-state="next"] .q { fill: #fdfcf8; animation: none }
+
+@media (prefers-reduced-motion: reduce) {
+  .line-art * { animation: none !important; transition: none !important }
+}
