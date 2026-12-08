@@ -16,7 +16,11 @@
 .za-results li strong { margin-left:auto }
 .za-results i { display:block; height:.5rem; background:#d7d6cf; margin-top:.4rem }
 .za-results i::after { content:""; display:block; width:var(--value); height:100%; background:var(--accent) }
+/* Pattern label sits on its heading, echoing the patterns in section 02 */
+.za-pattern { margin-top:2.6rem }
+.za-pattern + h3 { margin-top:.3rem }
 @media(max-width:600px) {
   .za-baseline { grid-template-columns:1fr; gap:1rem }
   .za-baseline figure { width:min(100%,230px); justify-self:center }
+  #design .facts div { grid-template-columns:1fr; gap:.2rem }
 }
