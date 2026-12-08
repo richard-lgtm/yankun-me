@@ -24,7 +24,7 @@
       </video></div>
       <figcaption id="tour-caption">Product walkthrough / 25 seconds, no audio. Explore trending searches and top-clicked products, then follow an assortment opportunity into its performance chart and attribute trends.</figcaption>
     </figure>
-    <p class="summary sheet">Market Insight turns Zalando’s search and customer data into buying decisions for brand partners. I designed it for two moments: a trader adjusting stock this week, and a merchandiser choosing next season’s assortment.</p>
+    <p class="summary sheet">Market Insight turns Zalando’s search and customer data into insight brand partners can act on, early enough to change what they buy. I designed it for two moments: a trader adjusting stock this week, and a merchandiser choosing next season’s assortment.</p>
   </section>
   <dl class="facts sheet">
     <div><dt>My role</dt><dd>Product designer: problem framing, use cases, prototypes, partner validation, detailed design, and data quality</dd></div>
@@ -35,12 +35,17 @@
     <aside><nav aria-label="Case study chapters"><p class="eyebrow">In this study</p><a href="#challenge">01 &nbsp; The question</a><a href="#research">02 &nbsp; Finding the scope</a><a href="#design">03 &nbsp; Design decisions</a><a href="#outcome">04 &nbsp; Results</a><a href="#future">05 &nbsp; Future considerations</a></nav></aside>
     <article>
       <section id="challenge"><p class="eyebrow">01 / The question</p><h2>A sales report can tell you what fell. It can’t tell you why.</h2>
-        <p>Take outerwear. A trader spots a drop in the weekly sales review. If demand is down across Zalando, ordering more stock may be the wrong response. If peers are growing while the brand is falling behind, the same number calls for a closer look at the assortment.</p>
+        <p>In the weekly trading review, a trader sees a category drop or an item selling out too fast. The first question is: is this me, or is the whole market down? Only market context can answer it, and only then can they decide whether to pull stock from other channels, prioritize a shipment, or reorder from the factory.</p>
         <p>For a platform merchandiser planning next season, nothing has to be going wrong. Their starting question is almost the opposite: where is shopper demand growing faster than the available assortment?</p>
-        <p>Our brief was “market insight.” I narrowed the design question to something both partners could use: <strong>what would they do differently after reading the page?</strong></p>
+        <p>Our charter: help partners understand how market dynamics and customer demand on Zalando are changing, so they can adjust their assortment earlier and run their business on Zalando more efficiently.</p>
+        <div class="decision"><span class="eyebrow">Success metrics</span><ol>
+          <li><strong>Adoption rate / WAU.</strong> Do partners adopt the product and keep coming back?</li>
+          <li><strong>Whitespace closure.</strong> Do they act on what they see and close unmet demand gaps?</li>
+          <li><strong>GMV uplift.</strong> Does the business follow once they act?</li>
+        </ol></div>
       </section>
-      <section id="research"><p class="eyebrow">02 / Finding the scope</p><h2>Six concepts helped us choose what not to build.</h2>
-        <p>We brought low-fidelity concepts for diagnostics, competitor analysis, trends, and pricing into partner interviews. Trends and competitor comparisons stood out. That still left a choice: follow social-media signals, or show what shoppers were already doing on Zalando?</p>
+      <section id="research"><p class="eyebrow">02 / Finding the scope</p><h2>From fuzzy to focused.</h2>
+        <p>“Market insight” can mean almost anything. Rather than jump to a solution, we put six low-fidelity concepts in front of partners, covering diagnostics, competitor analysis, trends and pricing, and narrowed the scope through interviews. Trends and competitor comparisons stood out. That still left a choice: follow social-media signals, or use Zalando’s own platform data?</p>
         <div class="screen-series" aria-label="Three stages of exploration">
           <figure><a class="zoom" href="projects/market-insight/concepts.webp"><img loading="lazy" width="1200" height="540" src="projects/market-insight/concepts.webp" alt="Low-fidelity concepts for comparing performance, supply, and trends"></a><figcaption><strong>Diverge.</strong> Test which partner questions are worth answering.</figcaption></figure>
           <figure><a class="zoom" href="projects/market-insight/trend-exploration.webp"><img loading="lazy" width="2169" height="972" src="projects/market-insight/trend-exploration.webp" alt="Exploration comparing rising and declining styles"></a><figcaption><strong>Validate.</strong> Explore trends and competitor comparisons with partners.</figcaption></figure>
@@ -48,8 +53,8 @@
         </div>
         <div class="decision"><span class="eyebrow">Scope decision</span><p>To meet the first-release timeline, we chose Zalando’s own platform signals over social-media trends. We focused on the level-three category, or article type: specific enough to compare a brand’s jacket assortment with demand for jackets across the platform.</p></div>
       </section>
-      <section id="design"><p class="eyebrow">03 / Design decisions</p><h2>Two starting points. One diagnosis.</h2>
-        <p>Making both roles start from a sales report would have buried the merchandiser’s use case. Instead, the trader enters from the weekly sales table; the merchandiser enters from a market overview during quarterly season planning. Both need the same comparison once they pick an article type.</p>
+      <section id="design"><p class="eyebrow">03 / Design decisions</p><h2>One set of data, two very different ways of using it.</h2>
+        <p>The trader is problem-driven: they start bottom-up, from their own sales, and turn to the market for the reason. The merchandiser is opportunity-driven: they start top-down, from the market, looking for growing article types, rising attributes and supply gaps. Both end up needing the same article-type comparison.</p>
         <figure class="route"><div class="paths"><div><span class="eyebrow">Platform trader / weekly review</span><b>Start with a drop</b><span>Compare a declining category with the market to decide whether to shift stock, expedite a shipment, or reorder.</span></div><div><span class="eyebrow">Platform merchandiser / quarterly planning</span><b>Start with a gap</b><span>Look for growing article types, rising attributes, and gaps in supply. Choose the pieces of the brand’s collection that best match demand.</span></div></div><div class="destination"><span class="eyebrow">Shared destination</span><b>Article-type diagnosis</b><span>Market context → Peer comparison → Product trends</span></div><figcaption>Partner workflows / A bottom-up trading review and a top-down planning workflow</figcaption></figure>
         <h3>Put diagnosis inside the weekly review.</h3>
         <p>A trader might notice outerwear sales falling or an item selling out too quickly. A link from that row keeps the article type in view while the trader checks whether the change is specific to the brand or part of a wider shift.</p>
@@ -57,8 +62,8 @@
         <h3>Give planning its own front door.</h3>
         <p>On the Market Insights homepage, the merchandiser can scan trending searches and opportunities by article type without first choosing a product from their own sales table. Opening an opportunity brings them to the trends and diagnosis view, where they can check whether it fits their collection.</p>
         <figure><a class="zoom" href="projects/market-insight/merchandiser-flow.png"><img loading="lazy" src="projects/market-insight/merchandiser-flow.png" width="1138" height="526" alt="Wireframe linking an opportunity card on the Market Insights homepage to an article-type view with peer comparisons and market trends"></a><figcaption>Merchandiser entry / The planning path, from a platform opportunity to an article-type comparison</figcaption></figure>
-        <h3>Choose the question before the metric.</h3>
-        <p>I worked with the applied scientists to match each metric to a question. Search volume shows what attracts interest, add-to-cart rate indicates intent, and sell-through shows how stock is moving. To make comparison useful without revealing sensitive volumes, we used change rates and percentile ranks. A common time window, refresh cadence, and visible “data as of” date kept the comparisons consistent.</p>
+        <h3>Define the data first.</h3>
+        <p>The hardest part wasn’t the interface; it was deciding which numbers to show, together with the applied scientists. Every metric has to answer a concrete question. If it can’t, it doesn’t make it into the UI. Search volume, add-to-cart rate and sell-through each answer something different. Absolute volumes can be sensitive, so we used change rates and percentile ranks, which hide the scale but still show whether a partner is growing or falling. One time window, one refresh cadence and a visible “data as of” date keep our numbers and theirs consistent.</p>
         <h3>Show the market before the products.</h3>
         <p>The diagnosis starts with the market, then shows the brand against peers. Only then does it surface growing products and related measures. A trader can use that sequence to decide whether to shift stock from another channel, prioritize a shipment, or reorder.</p>
         <figure><a class="zoom" href="projects/market-insight/diagnosis-hierarchy.webp"><img loading="lazy" width="1626" height="1170" src="projects/market-insight/diagnosis-hierarchy.webp" alt="Annotated diagnosis page highlighting market context, brand performance versus peers, and trends with related product metrics"></a><figcaption>Diagnosis hierarchy / Each layer answers the next question a partner asks.</figcaption></figure>
@@ -73,19 +78,25 @@
       <section id="outcome"><p class="eyebrow">04 / Results</p><h2>All 220 beta spots filled almost immediately.</h2>
         <p>In early testing, partners could describe what they would do after reading the page. The beta gave us a different signal: when we opened Market Insight to 220 partners, every spot was taken. One month later, adoption among beta partners was <strong>about 70%</strong>.</p>
         <div class="decision"><span class="eyebrow">What I’d measure next</span><p>Adoption tells us who tried Market Insight. To understand engagement, I’d measure how many of those partners returned in a later week to review another article type. Then I’d ask whether that review changed a stock decision.</p></div>
-        <h3>What I’d carry forward</h3><p>A rough prototype surfaced disagreements about the underlying data sooner than a polished dashboard could. I’d bring design, science, commercial, legal, and engineering into that conversation early again. Helping our Shenzhen designers shape the questions, not just the screens, was as important as the final layout.</p>
+        <h3>What I took from it</h3>
+        <ol>
+          <li><strong>Prototype early, and often.</strong> A rough prototype surfaces disagreement faster than a precise description.</li>
+          <li><strong>Align with every kind of stakeholder.</strong> Science, commercial, legal, engineering: the earlier they are in the room, the less rework later.</li>
+          <li><strong>Shape the problem, don’t wait for specs.</strong> I pushed our Shenzhen designers into the definition phase, raising questions instead of receiving requirements.</li>
+        </ol>
       </section>
       <section id="future" aria-labelledby="future-title"><p class="eyebrow">05 / Future considerations</p><h2 id="future-title">Could an AI summary help a trader decide where to look first?</h2>
         <p>In the prototype, sneaker sales fell 21% in a week. That looks like the most urgent problem until the weekly market insight shows the sneaker market fell too. Trousers tell a different story: the brand fell 18.1% while the market dipped just 3.6%. The summary sets those market movements against the partner’s own sales, so the gap is visible before they open the sales table.</p>
-        <h3>Start with weekly market insights against my sales.</h3>
+        <h3>Start with a high-level highlight.</h3>
+        <p>Before any table, the weekly summary puts the brand next to the market: GMV down 16.8% week on week against a market down 3.5%, then broken down by the top three article types, each compared with its own market benchmark.</p>
         <div class="screen-series">
-          <figure><a class="zoom" href="projects/market-insight/ai-sales.webp"><img loading="lazy" src="projects/market-insight/ai-sales.webp" width="1440" height="1534" alt="Market insights screen with a weekly summary comparing the brand’s sales with the market"></a><figcaption><strong>Weekly market insights.</strong> Set the brand’s sales against the market before opening the sales table.</figcaption></figure>
+          <figure><a class="zoom" href="projects/market-insight/ai-overview.webp"><img loading="lazy" src="projects/market-insight/ai-overview.webp" width="1877" height="2000" alt="Market Insights homepage with the AI weekly summary comparing brand and market GMV, above trending searches and top clicked products"></a><figcaption><strong>Market Insights homepage.</strong> Read the brand-versus-market summary before anything else.</figcaption></figure>
           <figure><a class="zoom" href="projects/market-insight/ai-summary.webp"><img loading="lazy" src="projects/market-insight/ai-summary.webp" width="1376" height="402" alt="Expanded AI summary showing weekly brand and market sales changes for sneakers, trousers, and low shoes. Trousers have the widest gap at 14.5 percentage points."></a><figcaption><strong>Expanded summary.</strong> Compare each article type with its own market benchmark.</figcaption></figure>
         </div>
-        <h3>Follow a finding into one article type.</h3>
-        <p>In the jacket example, the brand’s sales grew, but the market grew faster. The summary points the trader toward fabric and colour trends. Opening the fabric review shows which materials widened the gap and which helped narrow it.</p>
+        <h3>Then dig into one article type.</h3>
+        <p>In the T-shirt top example, GMV fell 22.5% week on week, 13.8pp behind the market’s 8.7% decline. The AI highlight links to fabric and colour reviews. Opening the fabric review shows that Jersey and Sweat widened the gap, while Piqué and Mesh partly offset it.</p>
         <div class="screen-series">
-          <figure><a class="zoom" href="projects/market-insight/ai-jacket.webp"><img loading="lazy" src="projects/market-insight/ai-jacket.webp" width="1440" height="1927" alt="Full jacket diagnosis screen with an AI summary linking to fabric and colour reviews"></a><figcaption><strong>Jacket diagnosis.</strong> Move from overall growth to a specific assortment question.</figcaption></figure>
+          <figure><a class="zoom" href="projects/market-insight/ai-tshirt.webp"><img loading="lazy" src="projects/market-insight/ai-tshirt.webp" width="1495" height="2000" alt="T-shirt top diagnosis page with an AI highlights panel linking to fabric and colour reviews, above platform and peer insights"></a><figcaption><strong>T-shirt top diagnosis.</strong> The AI highlight points to the next question: fabric or colour.</figcaption></figure>
           <figure class="fabric-detail"><a class="zoom" href="projects/market-insight/ai-fabric.webp"><img loading="lazy" src="projects/market-insight/ai-fabric.webp" width="532" height="1176" alt="Fabric review drawer with a contribution chart showing jersey and sweat widening the peer gap and piqué and mesh partly offsetting it"></a><figcaption><strong>Fabric review drawer.</strong> Compare the contribution estimates with the search evidence behind them.</figcaption></figure>
         </div>
         <p>I’d test whether traders can identify the category that needs attention and explain why they chose it. The summary should point to a question worth investigating, not claim to know what caused the gap.</p>
